@@ -1,0 +1,145 @@
+{
+  "model": "google/gemini-3.5-flash",
+  "n_reviews": 150,
+  "n_sentences": 712,
+  "coverage": {
+    "A": 712,
+    "B": 712,
+    "C": 712
+  },
+  "label_share": {
+    "orig_gemini25": {
+      "negative": 51.7,
+      "positive": 36.1,
+      "neutral": 12.2
+    },
+    "A": {
+      "negative": 52.5,
+      "positive": 36.4,
+      "neutral": 11.1
+    },
+    "B": {
+      "negative": 52.2,
+      "positive": 37.9,
+      "neutral": 9.8
+    },
+    "C": {
+      "negative": 53.7,
+      "positive": 40.4,
+      "neutral": 5.9
+    }
+  },
+  "short_fragments_by_field": {
+    "orig_gemini25": {
+      "liked": {
+        "n": 90,
+        "neutral_pct": 23.3,
+        "consistent_pct": 72.2
+      },
+      "disliked": {
+        "n": 57,
+        "neutral_pct": 15.8,
+        "consistent_pct": 77.2
+      }
+    },
+    "A": {
+      "liked": {
+        "n": 90,
+        "neutral_pct": 22.2,
+        "consistent_pct": 72.2
+      },
+      "disliked": {
+        "n": 57,
+        "neutral_pct": 12.3,
+        "consistent_pct": 80.7
+      }
+    },
+    "B": {
+      "liked": {
+        "n": 90,
+        "neutral_pct": 20.0,
+        "consistent_pct": 74.4
+      },
+      "disliked": {
+        "n": 57,
+        "neutral_pct": 12.3,
+        "consistent_pct": 80.7
+      }
+    },
+    "C": {
+      "liked": {
+        "n": 90,
+        "neutral_pct": 1.1,
+        "consistent_pct": 94.4
+      },
+      "disliked": {
+        "n": 57,
+        "neutral_pct": 7.0,
+        "consistent_pct": 87.7
+      }
+    }
+  },
+  "kappa_between": {
+    "A_vs_B": [
+      0.898,
+      712
+    ],
+    "B_vs_C": [
+      0.91,
+      712
+    ],
+    "A_vs_C": [
+      0.838,
+      712
+    ],
+    "orig_vs_A": [
+      0.884,
+      712
+    ],
+    "orig_vs_B": [
+      0.884,
+      712
+    ],
+    "orig_vs_C": [
+      0.82,
+      712
+    ]
+  },
+  "flip_pct": {
+    "A_vs_B": 5.9,
+    "B_vs_C": 5.1
+  },
+  "vs_panel_majority": {
+    "orig_gemini25": [
+      0.924,
+      89
+    ],
+    "A": [
+      0.925,
+      89
+    ],
+    "B": [
+      0.866,
+      89
+    ],
+    "C": [
+      0.866,
+      89
+    ]
+  },
+  "overall_category_pct": {
+    "A": 14.7,
+    "B": 14.7,
+    "C": 13.6
+  },
+  "kappa_category": {
+    "A_vs_B": [
+      0.88,
+      712
+    ],
+    "B_vs_C": [
+      0.951,
+      712
+    ]
+  }
+}
