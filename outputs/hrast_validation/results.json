@@ -1,0 +1,942 @@
+{
+  "gold": "HRAST human labels (Kaggle, CC BY-NC 4.0)",
+  "n_pool_after_cleaning": 23094,
+  "population_share": {
+    "positive": 0.5112,
+    "negative": 0.4546,
+    "neutral": 0.0343
+  },
+  "sample": {
+    "positive": 200,
+    "negative": 200,
+    "neutral": 100
+  },
+  "threshold": 0.2,
+  "calls": {
+    "explain|google/gemini-3.5-flash": {
+      "n": 150,
+      "parsed": 150,
+      "mean_cost_usd": 0.00242,
+      "total_cost_usd": 0.362
+    },
+    "panel|meta-llama/llama-3.3-70b-instruct": {
+      "n": 500,
+      "parsed": 499,
+      "mean_cost_usd": 0.00024,
+      "total_cost_usd": 0.122
+    },
+    "panel|openai/gpt-4o-mini": {
+      "n": 500,
+      "parsed": 500,
+      "mean_cost_usd": 7e-05,
+      "total_cost_usd": 0.035
+    },
+    "pipe|google/gemini-3.5-flash": {
+      "n": 1096,
+      "parsed": 1094,
+      "mean_cost_usd": 0.00987,
+      "total_cost_usd": 10.816
+    },
+    "pipe|meta-llama/llama-3.3-70b-instruct": {
+      "n": 2500,
+      "parsed": 2489,
+      "mean_cost_usd": 0.00025,
+      "total_cost_usd": 0.626
+    }
+  },
+  "sentiment_vs_human": {
+    "Liska (Gemini 3.5 Flash)": {
+      "n": 500,
+      "kappa": 0.759,
+      "kappa_ci95": [
+        0.712,
+        0.808
+      ],
+      "accuracy": 0.848,
+      "macro_precision": 0.816,
+      "macro_recall": 0.793,
+      "macro_f1": 0.8,
+      "macro_f1_ci95": [
+        0.76,
+        0.839
+      ],
+      "per_class": {
+        "negative": {
+          "precision": 0.872,
+          "recall": 0.92,
+          "f1-score": 0.895,
+          "support": 200
+        },
+        "neutral": {
+          "precision": 0.703,
+          "recall": 0.52,
+          "f1-score": 0.598,
+          "support": 100
+        },
+        "positive": {
+          "precision": 0.874,
+          "recall": 0.94,
+          "f1-score": 0.906,
+          "support": 200
+        }
+      },
+      "coverage": 500,
+      "prevalence_weighted_accuracy": 0.917,
+      "confusion": {
+        "negative": {
+          "negative": 184,
+          "neutral": 26,
+          "positive": 1
+        },
+        "neutral": {
+          "negative": 11,
+          "neutral": 52,
+          "positive": 11
+        },
+        "positive": {
+          "negative": 5,
+          "neutral": 22,
+          "positive": 188
+        }
+      }
+    },
+    "Liska (Llama 3.3 70B)": {
+      "n": 499,
+      "kappa": 0.764,
+      "kappa_ci95": [
+        0.715,
+        0.812
+      ],
+      "accuracy": 0.85,
+      "macro_precision": 0.821,
+      "macro_recall": 0.812,
+      "macro_f1": 0.815,
+      "macro_f1_ci95": [
+        0.776,
+        0.852
+      ],
+      "per_class": {
+        "negative": {
+          "precision": 0.921,
+          "recall": 0.875,
+          "f1-score": 0.897,
+          "support": 200
+        },
+        "neutral": {
+          "precision": 0.689,
+          "recall": 0.62,
+          "f1-score": 0.653,
+          "support": 100
+        },
+        "positive": {
+          "precision": 0.854,
+          "recall": 0.94,
+          "f1-score": 0.895,
+          "support": 199
+        }
+      },
+      "coverage": 499,
+      "prevalence_weighted_accuracy": 0.899,
+      "confusion": {
+        "negative": {
+          "negative": 175,
+          "neutral": 13,
+          "positive": 2
+        },
+        "neutral": {
+          "negative": 18,
+          "neutral": 62,
+          "positive": 10
+        },
+        "positive": {
+          "negative": 7,
+          "neutral": 25,
+          "positive": 187
+        }
+      }
+    },
+    "Panel prompt: GPT-4o-mini": {
+      "n": 500,
+      "kappa": 0.768,
+      "kappa_ci95": [
+        0.718,
+        0.814
+      ],
+      "accuracy": 0.848,
+      "macro_precision": 0.829,
+      "macro_recall": 0.845,
+      "macro_f1": 0.829,
+      "macro_f1_ci95": [
+        0.791,
+        0.863
+      ],
+      "per_class": {
+        "negative": {
+          "precision": 0.926,
+          "recall": 0.87,
+          "f1-score": 0.897,
+          "support": 200
+        },
+        "neutral": {
+          "precision": 0.601,
+          "recall": 0.83,
+          "f1-score": 0.697,
+          "support": 100
+        },
+        "positive": {
+          "precision": 0.96,
+          "recall": 0.835,
+          "f1-score": 0.893,
+          "support": 200
+        }
+      },
+      "coverage": 500,
+      "prevalence_weighted_accuracy": 0.851,
+      "confusion": {
+        "negative": {
+          "negative": 174,
+          "neutral": 13,
+          "positive": 1
+        },
+        "neutral": {
+          "negative": 23,
+          "neutral": 83,
+          "positive": 32
+        },
+        "positive": {
+          "negative": 3,
+          "neutral": 4,
+          "positive": 167
+        }
+      }
+    },
+    "Panel prompt: Llama 3.3 70B": {
+      "n": 499,
+      "kappa": 0.769,
+      "kappa_ci95": [
+        0.719,
+        0.816
+      ],
+      "accuracy": 0.852,
+      "macro_precision": 0.821,
+      "macro_recall": 0.822,
+      "macro_f1": 0.821,
+      "macro_f1_ci95": [
+        0.782,
+        0.857
+      ],
+      "per_class": {
+        "negative": {
+          "precision": 0.865,
+          "recall": 0.905,
+          "f1-score": 0.885,
+          "support": 199
+        },
+        "neutral": {
+          "precision": 0.657,
+          "recall": 0.67,
+          "f1-score": 0.663,
+          "support": 100
+        },
+        "positive": {
+          "precision": 0.942,
+          "recall": 0.89,
+          "f1-score": 0.915,
+          "support": 200
+        }
+      },
+      "coverage": 499,
+      "prevalence_weighted_accuracy": 0.889,
+      "confusion": {
+        "negative": {
+          "negative": 180,
+          "neutral": 26,
+          "positive": 2
+        },
+        "neutral": {
+          "negative": 15,
+          "neutral": 67,
+          "positive": 20
+        },
+        "positive": {
+          "negative": 4,
+          "neutral": 7,
+          "positive": 178
+        }
+      }
+    },
+    "VADER": {
+      "n": 500,
+      "kappa": 0.405,
+      "kappa_ci95": [
+        0.348,
+        0.462
+      ],
+      "accuracy": 0.594,
+      "macro_precision": 0.661,
+      "macro_recall": 0.607,
+      "macro_f1": 0.572,
+      "macro_f1_ci95": [
+        0.529,
+        0.614
+      ],
+      "per_class": {
+        "negative": {
+          "precision": 0.923,
+          "recall": 0.36,
+          "f1-score": 0.518,
+          "support": 200
+        },
+        "neutral": {
+          "precision": 0.324,
+          "recall": 0.67,
+          "f1-score": 0.436,
+          "support": 100
+        },
+        "positive": {
+          "precision": 0.735,
+          "recall": 0.79,
+          "f1-score": 0.761,
+          "support": 200
+        }
+      },
+      "coverage": 500,
+      "prevalence_weighted_accuracy": 0.59,
+      "confusion": {
+        "negative": {
+          "negative": 72,
+          "neutral": 5,
+          "positive": 1
+        },
+        "neutral": {
+          "negative": 99,
+          "neutral": 67,
+          "positive": 41
+        },
+        "positive": {
+          "negative": 29,
+          "neutral": 28,
+          "positive": 158
+        }
+      }
+    },
+    "RoBERTa": {
+      "n": 500,
+      "kappa": 0.555,
+      "kappa_ci95": [
+        0.499,
+        0.611
+      ],
+      "accuracy": 0.7,
+      "macro_precision": 0.723,
+      "macro_recall": 0.7,
+      "macro_f1": 0.68,
+      "macro_f1_ci95": [
+        0.639,
+        0.719
+      ],
+      "per_class": {
+        "negative": {
+          "precision": 0.925,
+          "recall": 0.555,
+          "f1-score": 0.694,
+          "support": 200
+        },
+        "neutral": {
+          "precision": 0.378,
+          "recall": 0.7,
+          "f1-score": 0.491,
+          "support": 100
+        },
+        "positive": {
+          "precision": 0.867,
+          "recall": 0.845,
+          "f1-score": 0.856,
+          "support": 200
+        }
+      },
+      "coverage": 500,
+      "prevalence_weighted_accuracy": 0.708,
+      "confusion": {
+        "negative": {
+          "negative": 111,
+          "neutral": 9,
+          "positive": 0
+        },
+        "neutral": {
+          "negative": 84,
+          "neutral": 70,
+          "positive": 31
+        },
+        "positive": {
+          "negative": 5,
+          "neutral": 21,
+          "positive": 169
+        }
+      }
+    }
+  },
+  "panel_gpt_vs_llama_kappa": 0.853,
+  "panel_agreed_subset_vs_human": {
+    "n": 451,
+    "accuracy": 0.889
+  },
+  "category_hit_rate_vs_human_aspects": {
+    "Liska (Gemini 3.5 Flash)": {
+      "n": 498,
+      "hit_rate": 0.735,
+      "n_single_aspect": 382,
+      "hit_rate_single_aspect": 0.723
+    },
+    "Liska (Llama 3.3 70B)": {
+      "n": 498,
+      "hit_rate": 0.747,
+      "n_single_aspect": 383,
+      "hit_rate_single_aspect": 0.731
+    },
+    "Panel prompt: GPT-4o-mini": {
+      "n": 499,
+      "hit_rate": 0.862,
+      "n_single_aspect": 383,
+      "hit_rate_single_aspect": 0.883
+    },
+    "Panel prompt: Llama 3.3 70B": {
+      "n": 498,
+      "hit_rate": 0.882,
+      "n_single_aspect": 383,
+      "hit_rate_single_aspect": 0.896
+    }
+  },
+  "self_consistency": [
+    {
+      "model": "google/gemini-3.5-flash",
+      "runs": 3,
+      "n_sentences": 150,
+      "fleiss_kappa": 0.993,
+      "mean_pairwise_cohen_kappa": 0.993,
+      "min_pairwise_cohen_kappa": 0.989,
+      "unanimous_label_pct": 99.3,
+      "identical_score_pct": 82.0,
+      "mean_score_sd": 0.0091,
+      "max_score_range": 0.3
+    },
+    {
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "runs": 5,
+      "n_sentences": 491,
+      "fleiss_kappa": 0.983,
+      "mean_pairwise_cohen_kappa": 0.983,
+      "min_pairwise_cohen_kappa": 0.974,
+      "unanimous_label_pct": 98.0,
+      "identical_score_pct": 78.6,
+      "mean_score_sd": 0.022,
+      "max_score_range": 0.65
+    }
+  ],
+  "accuracy_per_run": {
+    "google/gemini-3.5-flash": [
+      0.84,
+      0.847,
+      0.847
+    ],
+    "meta-llama/llama-3.3-70b-instruct": [
+      0.85,
+      0.849,
+      0.849,
+      0.847,
+      0.849
+    ]
+  },
+  "pipe_multi_segment_pct": {
+    "google/gemini-3.5-flash": 3.1,
+    "meta-llama/llama-3.3-70b-instruct": 1.4
+  },
+  "explain": {
+    "n_requested": 150,
+    "n_parsed": 150,
+    "explain_label_vs_pipeline_label_agreement": 0.94,
+    "explain_label_vs_human": 0.927,
+    "n_spans": 220,
+    "spans_verbatim_pct": 100.0,
+    "spans_verbatim_case_insensitive_pct": 100.0,
+    "polar_with_evidence_pct": 100.0,
+    "evidence_word_share_median": 0.5,
+    "evidence_words_median": 4.0,
+    "top_evidence_words_positive": [
+      [
+        "good",
+        16
+      ],
+      [
+        "nice",
+        15
+      ],
+      [
+        "location",
+        12
+      ],
+      [
+        "friendly",
+        8
+      ],
+      [
+        "helpful",
+        7
+      ],
+      [
+        "view",
+        4
+      ],
+      [
+        "clean",
+        4
+      ],
+      [
+        "comfortable",
+        4
+      ],
+      [
+        "really",
+        4
+      ],
+      [
+        "new",
+        3
+      ],
+      [
+        "walk",
+        3
+      ],
+      [
+        "breakfast",
+        3
+      ],
+      [
+        "quiet",
+        3
+      ],
+      [
+        "great",
+        3
+      ],
+      [
+        "staff",
+        3
+      ],
+      [
+        "free",
+        3
+      ],
+      [
+        "close",
+        2
+      ],
+      [
+        "old",
+        2
+      ],
+      [
+        "perfect",
+        2
+      ],
+      [
+        "bed",
+        2
+      ]
+    ],
+    "top_evidence_words_negative": [
+      [
+        "not",
+        15
+      ],
+      [
+        "no",
+        9
+      ],
+      [
+        "small",
+        8
+      ],
+      [
+        "noisy",
+        5
+      ],
+      [
+        "clean",
+        4
+      ],
+      [
+        "dirty",
+        4
+      ],
+      [
+        "bit",
+        4
+      ],
+      [
+        "good",
+        3
+      ],
+      [
+        "poor",
+        3
+      ],
+      [
+        "breakfast",
+        3
+      ],
+      [
+        "air",
+        2
+      ],
+      [
+        "more",
+        2
+      ],
+      [
+        "like",
+        2
+      ],
+      [
+        "hostel",
+        2
+      ],
+      [
+        "old",
+        2
+      ],
+      [
+        "smaller",
+        2
+      ],
+      [
+        "dark",
+        2
+      ],
+      [
+        "quite",
+        2
+      ],
+      [
+        "hot",
+        2
+      ],
+      [
+        "elevator",
+        2
+      ]
+    ],
+    "negative_evidence_with_negator_pct": 32.9,
+    "deletion_test": {
+      "del_evidence": {
+        "n": 117,
+        "label_changed_pct": 89.7,
+        "to_neutral_pct": 87.2,
+        "flipped_polarity_pct": 2.6,
+        "mean_abs_score_drop": 0.653
+      },
+      "del_random": {
+        "n": 117,
+        "label_changed_pct": 19.7,
+        "to_neutral_pct": 17.9,
+        "flipped_polarity_pct": 1.7,
+        "mean_abs_score_drop": 0.162
+      },
+      "paired": {
+        "n": 117,
+        "evidence_changed_pct": 89.7,
+        "random_changed_pct": 19.7
+      }
+    }
+  },
+  "log_odds_fig4_corpus": {
+    "positive": [
+      {
+        "term": "location",
+        "z": 20.1,
+        "n_pos": 1101,
+        "n_neg": 22
+      },
+      {
+        "term": "good",
+        "z": 17.11,
+        "n_pos": 983,
+        "n_neg": 98
+      },
+      {
+        "term": "staff",
+        "z": 16.29,
+        "n_pos": 1189,
+        "n_neg": 250
+      },
+      {
+        "term": "great",
+        "z": 13.5,
+        "n_pos": 553,
+        "n_neg": 30
+      },
+      {
+        "term": "friendly",
+        "z": 13.33,
+        "n_pos": 523,
+        "n_neg": 22
+      },
+      {
+        "term": "helpful",
+        "z": 13.13,
+        "n_pos": 516,
+        "n_neg": 25
+      },
+      {
+        "term": "excellent",
+        "z": 12.46,
+        "n_pos": 425,
+        "n_neg": 5
+      },
+      {
+        "term": "comfortable",
+        "z": 10.27,
+        "n_pos": 365,
+        "n_neg": 37
+      },
+      {
+        "term": "nice",
+        "z": 9.26,
+        "n_pos": 297,
+        "n_neg": 30
+      },
+      {
+        "term": "clean",
+        "z": 9.17,
+        "n_pos": 334,
+        "n_neg": 51
+      },
+      {
+        "term": "tube",
+        "z": 8.54,
+        "n_pos": 266,
+        "n_neg": 32
+      },
+      {
+        "term": "lovely",
+        "z": 8.3,
+        "n_pos": 187,
+        "n_neg": 1
+      },
+      {
+        "term": "kensington",
+        "z": 8.24,
+        "n_pos": 199,
+        "n_neg": 7
+      },
+      {
+        "term": "close",
+        "z": 7.45,
+        "n_pos": 196,
+        "n_neg": 21
+      },
+      {
+        "term": "station",
+        "z": 7.31,
+        "n_pos": 176,
+        "n_neg": 14
+      }
+    ],
+    "negative": [
+      {
+        "term": "not",
+        "z": -12.93,
+        "n_pos": 73,
+        "n_neg": 800
+      },
+      {
+        "term": "poor",
+        "z": -7.48,
+        "n_pos": 1,
+        "n_neg": 206
+      },
+      {
+        "term": "no",
+        "z": -6.77,
+        "n_pos": 65,
+        "n_neg": 328
+      },
+      {
+        "term": "tired",
+        "z": -6.65,
+        "n_pos": 4,
+        "n_neg": 173
+      },
+      {
+        "term": "bit",
+        "z": -6.51,
+        "n_pos": 15,
+        "n_neg": 197
+      },
+      {
+        "term": "noisy",
+        "z": -5.98,
+        "n_pos": 5,
+        "n_neg": 145
+      },
+      {
+        "term": "small",
+        "z": -5.9,
+        "n_pos": 18,
+        "n_neg": 177
+      },
+      {
+        "term": "didn",
+        "z": -5.46,
+        "n_pos": 27,
+        "n_neg": 180
+      },
+      {
+        "term": "wifi",
+        "z": -5.38,
+        "n_pos": 32,
+        "n_neg": 188
+      },
+      {
+        "term": "old",
+        "z": -5.22,
+        "n_pos": 6,
+        "n_neg": 117
+      },
+      {
+        "term": "work",
+        "z": -5.06,
+        "n_pos": 6,
+        "n_neg": 111
+      },
+      {
+        "term": "expensive",
+        "z": -4.97,
+        "n_pos": 5,
+        "n_neg": 105
+      },
+      {
+        "term": "dated",
+        "z": -4.95,
+        "n_pos": 10,
+        "n_neg": 118
+      },
+      {
+        "term": "bathroom",
+        "z": -4.83,
+        "n_pos": 37,
+        "n_neg": 176
+      },
+      {
+        "term": "need",
+        "z": -4.49,
+        "n_pos": 20,
+        "n_neg": 126
+      }
+    ],
+    "n": {
+      "positive": 5302,
+      "negative": 4543,
+      "neutral": 1186
+    },
+    "category_polarity_share": {
+      "Facilities": {
+        "negative": 0.46,
+        "neutral": 0.09,
+        "positive": 0.45
+      },
+      "Food": {
+        "negative": 0.443,
+        "neutral": 0.107,
+        "positive": 0.45
+      },
+      "Location": {
+        "negative": 0.195,
+        "neutral": 0.136,
+        "positive": 0.669
+      },
+      "Overall": {
+        "negative": 0.71,
+        "neutral": 0.084,
+        "positive": 0.205
+      },
+      "Room": {
+        "negative": 0.561,
+        "neutral": 0.087,
+        "positive": 0.352
+      },
+      "Staff": {
+        "negative": 0.221,
+        "neutral": 0.029,
+        "positive": 0.75
+      },
+      "Value": {
+        "negative": 0.39,
+        "neutral": 0.075,
+        "positive": 0.535
+      }
+    },
+    "category_n": {
+      "Room": 3402,
+      "Location": 2133,
+      "Staff": 1399,
+      "Food": 1300,
+      "Overall": 974,
+      "Facilities": 766,
+      "Value": 385
+    }
+  },
+  "latency": {
+    "single sentence, Liska instruction | google/gemini-3.5-flash": {
+      "n": 246,
+      "median_s": 4.52,
+      "p90_s": 6.07,
+      "mean_s": 4.85,
+      "max_s": 12.64,
+      "median_input_chars": 23,
+      "median_completion_tokens": 900.0,
+      "median_reasoning_tokens": 829.0,
+      "n_with_retries": 0,
+      "dates": [
+        "2026-12-11"
+      ],
+      "concurrent_requests": [
+        3
+      ]
+    },
+    "single sentence, explanation prompt | google/gemini-3.5-flash": {
+      "n": 150,
+      "median_s": 2.26,
+      "p90_s": 2.78,
+      "mean_s": 2.33,
+      "max_s": 4.55,
+      "median_input_chars": 47,
+      "median_completion_tokens": 230.0,
+      "median_reasoning_tokens": 195.5,
+      "n_with_retries": 0,
+      "dates": [
+        "2026-12-11"
+      ],
+      "concurrent_requests": [
+        3
+      ]
+    },
+    "whole review | google/gemini-3.5-flash": {
+      "n": 50,
+      "median_s": 7.62,
+      "p90_s": 12.7,
+      "mean_s": 8.12,
+      "max_s": 15.81,
+      "median_input_chars": 156,
+      "median_completion_tokens": 1860.0,
+      "median_reasoning_tokens": 1577.0,
+      "n_with_retries": 0,
+      "dates": [
+        "2026-12-11"
+      ],
+      "concurrent_requests": [
+        1
+      ]
+    }
+  }
+}

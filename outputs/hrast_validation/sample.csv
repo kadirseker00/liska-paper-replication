@@ -1,0 +1,501 @@
+sid,sentence,Unnamed: 2,positive,negative,neutral,Clean,Comfort,Facilities/Amenities,Location,Restaurant (dinner),Staff,View (Balcony),Breakfast,Room,Pool,Beach,Bathroom/Shower (toilet),Bar,Bed,Parking,Noise,Reception-checkin,Lift,Value for money,Wi-Fi,Generic,Aspect,gold,gold_cats,in_C,in_X
+81,A 15 min walk to tivoli gardens and main square.,,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Location'],True,False
+89,A big plus is that they offer bikes free of charge for the guests.,,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,positive,"['Facilities', 'Value']",False,False
+126,A bit old hotel / interior.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,negative,['Overall'],False,False
+184,"A great location, very easy to get to from the airport.",,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,False
+214,A little far to walk to city but metro links were great.,,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,neutral,['Location'],True,False
+280,"A proper tent, window glass screened from outside would be useful.",,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,True
+310,A small hook next to the sink would be great.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,neutral,['Room'],False,False
+362,A waterboiler would be nice.,,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,"['Facilities', 'Room']",False,False
+423,"According the standard of four star hotel it seemed a bit under its stand as the carpet is dirty and old, breakfast also is not good value for money.",,0,1,0,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,negative,"['Food', 'Room']",False,True
+455,"Again, good wifi would help a lot!",,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,negative,['Facilities'],True,False
+491,Air conditioning was missing.,,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Facilities'],False,False
+507,Air-conditioning wasn't great but I think that was because of enforced energy saving.,,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,neutral,['Facilities'],False,False
+542,"All the food outlets are of exceptional standards, especially the Thai Blue Elephant restaurant.",,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Food'],True,True
+573,Also a sauna would have been nice to go to on a rainy day.,,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Facilities'],False,False
+638,Also there is only one swimming line reserved for hotel guests.,,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Facilities'],True,False
+652,"Also, covered paid parking in front!",,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,neutral,['Location'],True,False
+699,"Although the hotel offers discounted parking in a ""nearby"" car park, this is a 5-minute walk from the hotel.",,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,neutral,"['Location', 'Value']",False,False
+700,"Although the room is small, but you get everything what you need.",,0,0,1,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,neutral,"['Facilities', 'Room']",False,False
+724,Amazing choice of fresh foods.,,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Food'],True,False
+725,"Amazing crew, very modern and comfortable room.",,1,0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,"['Room', 'Staff']",False,False
+794,"And for the price in the center of Copenhagen, that was very good.",,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,positive,['Value'],True,False
+842,"Apparently new inside the building and rooms, same as the pictures.",,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,neutral,"['Overall', 'Room']",False,False
+906,At breakfast the selection is very small and the eggs were cold.,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],False,True
+963,Awesome view of the city.,,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],False,True
+1028,Bar and reception open.,,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,neutral,"['Food', 'Staff']",True,False
+1060,Basic but clean rooms.,,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,neutral,['Room'],False,False
+1072,Bath and toilet were separate.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,neutral,['Room'],False,False
+1184,Bathroom should be renovated.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+1197,Bathroom uncomfortable and not very functional.,,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+1230,Bathroom was pretty small and taking a shower was not comfortable.,,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,True
+1258,"Bathrooms a little too ""vintage"" compared to the level of customers to which the structure caters.",,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+1262,Bathrooms are small but new and clean.,,0,0,1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,neutral,['Room'],True,False
+1374,Bed and pillows were not comfy.,,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,negative,['Room'],True,False
+1423,"Bed was fine, but two separate single duvets.",,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,neutral,['Room'],True,False
+1439,Bed was super comfy.,,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,positive,['Room'],True,False
+1512,"Beds weren’t the most comfortable, but couldn’t fault other than that for city break.",,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,neutral,['Room'],False,False
+1516,Bedside cabinets.,,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,neutral,['Room'],False,False
+1621,"Breakast was good but not included (I did not know, only applicable if reserving directly).",,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Food'],False,False
+1702,"Breakfast could be more varied, our room was very small.",,0,1,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,"['Food', 'Room']",False,False
+1741,Breakfast full of desserts.,,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Food'],False,False
+1743,Breakfast good but not great.,,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Food'],False,False
+1751,Breakfast had a great variety and delicious.,,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Food'],False,False
+1757,Breakfast had good variety of food for vegetarians also.,,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Food'],False,False
+1759,Breakfast had to go to a cafe a bit of a walk away.,,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,"['Food', 'Location']",True,False
+1853,"Breakfast is served in a nearby bar, the voucher includes a coffee or cappuccino and a croissant.",,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,neutral,"['Food', 'Location', 'Value']",False,False
+1891,Breakfast not included in room rate.,,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,"['Food', 'Room']",True,False
+1919,Breakfast outside the hotel.,,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,"['Food', 'Location']",False,False
+1925,"Breakfast quite complete, would have expected more cakes / cookies but for me it is really not a problem.",,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Food'],False,False
+1926,Breakfast quite pricy.,,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,neutral,"['Food', 'Value']",True,False
+1987,Breakfast very basic and poor alternative.,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],True,False
+2050,Breakfast was enough and fresh (not really big).,,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Food'],False,False
+2083,Breakfast was good but could be better.,,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Food'],False,False
+2129,"Breakfast was not excellent, no closet in bedroom.",,0,1,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,"['Facilities', 'Food', 'Room']",False,False
+2134,Breakfast was not handled well.,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],True,True
+2135,"Breakfast was not included and if one wanted to have it, 18€ per person is an exaggeration.",,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],True,False
+2185,Breakfast was really really good.,,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Food'],False,True
+2216,"Breakfast was very crowded at around 9, there were no tables.",,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],True,False
+2221,"Breakfast was very fresh and tasty, super juice and coffee to go with it.",,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Food'],False,True
+2243,Breakfast were great but still does not justify the price.,,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,neutral,"['Food', 'Value']",True,False
+2310,Buffet breakfast offered a large variety of yummy stuff for each to their own liking.,,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Food'],True,False
+2365,But that's to be expected since the price is very competitive.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,negative,['Value'],False,False
+2513,"Centrally located, close to the highway but still nice and quiet.",,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,positive,"['Location', 'Room']",False,True
+2538,Cheapest food in town.,,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,positive,"['Food', 'Value']",False,False
+2575,Check out was at 11am.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,neutral,['Staff'],False,False
+2581,Check-in is at another property 15 minutes walk from the room.,,0,1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,negative,"['Location', 'Room', 'Staff']",False,True
+2593,Check-in was very slow due to the people in front asking no end of (borderline ridiculous) questions.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,negative,['Staff'],False,False
+2736,"Clean room, great breakfast friendly staf.",,1,0,0,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,"['Food', 'Room']",False,False
+2740,"Clean room, nice bed linen.",,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,positive,['Room'],True,True
+2998,"Clumsy decor (no closet, steps, no private shower).",,0,1,0,0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,negative,"['Facilities', 'Overall', 'Room']",False,True
+3065,Comfortable beds and a decent size shower!,,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,positive,['Room'],False,False
+3093,Comfortable rooms and helpful staff.,,1,0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,"['Room', 'Staff']",False,False
+3147,Complete breakfast and free coffee and tea 24h.,,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Food'],False,False
+3157,Conditions of hostel rather than hotel.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,negative,['Overall'],False,True
+3187,Convenient access to nearby parking garage.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,positive,['Location'],False,False
+3304,Cozy and clean room but not very large.,,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,neutral,['Room'],False,False
+3309,Cozy and elegant room.,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],True,False
+3323,"Cozy, friendly staff, varied breakfast, very comfortable beds.",,1,0,0,0,1,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,positive,"['Food', 'Room', 'Staff']",False,False
+3369,Daily room cleaning (lack of daily vacuum cleaner),,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,True
+3438,"Design of the hotel room and room takes a lot of getting used to with the colored lights and the fixtures in the hallway and in the room with ""rubber curtains"" that are lit.",,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,negative,"['Overall', 'Room']",False,False
+3446,"Despite corona restrictions, great and extensive breakfast offer.",,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Food'],False,False
+3474,Didn't have breakfast there so couldn't comment on it but full marks for all aspects that I did experience.,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],False,True
+3533,Dirty windows and pillows.,,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+3541,Discounted parking in the Wifi underground car park.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0,neutral,"['Facilities', 'Location', 'Value']",False,False
+3620,During the workout at the pool a bit too noisy.,,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,negative,"['Facilities', 'Room']",False,True
+3714,"Elevator is a nightmare, carpets look dirty and noisy floors,.",,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,negative,"['Facilities', 'Room']",False,True
+3733,Emma on the desk was so helpful.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,True
+3762,Especially 2 days without HOT WATER! Shower.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,True
+3825,Everything else you have to pay extra and that is not really a breakfast for Europeans.,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,negative,"['Food', 'Value']",False,False
+3826,"Everything else, smell of awesome humidity.",,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+3862,Everything was excellent except there was no food or snack available.,,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,neutral,['Food'],False,False
+3901,Everything was very good.,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,positive,['Overall'],False,True
+3908,Everything works by code.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,neutral,['Overall'],False,False
+3924,Excelent breakfast.,,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Food'],False,False
+4066,"Excellent location, bus stop right in front, very convenient.",,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,True
+4138,"Excellent soundproofing, amazing design (spectacular elevator and statues of original angels, unfortunately not for sale).",,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,positive,"['Overall', 'Room']",True,False
+4219,Extra cost for parking and breakfast.,,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,neutral,"['Food', 'Location']",False,False
+4246,Extremely noisy with traffic noise (Italians are infatuated with their car horns!).,,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,negative,"['Location', 'Room']",False,True
+4249,Extremely poor wifi connection.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,negative,['Facilities'],True,False
+4429,Firm bed.,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,positive,['Room'],False,False
+4445,"Firstly, the reception and where you pick up the keys was 1.",,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Staff'],True,False
+4448,five minutes from piazza plebiscito and perfect for getting around the sights of the city on foot.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],True,False
+4469,Flushing of the toilet in other rooms was also loud.,,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+4525,For two days no one came to clean the room.,,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,"['Room', 'Staff']",False,True
+4558,Free parking was available.,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,positive,"['Location', 'Value']",True,False
+4644,Friendly staff and excellent location for visiting the most beautiful places of Naples on foot.,,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,"['Location', 'Staff']",False,False
+4713,"Friendly welcome, clean, easy checkin.",,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,positive,"['Room', 'Staff']",True,True
+4743,"Front door locked at 10 pm, leaving us to make our way in the dark to the back.",,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,negative,['Overall'],True,False
+4786,Glass bathrooms.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,neutral,['Room'],False,False
+4819,Good bed.,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,positive,['Room'],False,False
+4868,Good breakfast.,,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Food'],True,False
+4871,"Good central location, friendly staff, plenty of free bottled water , free coffee, free buscuits, quite area, paid car parking nearby, central location and easily accessible by road and rail from the airport.",,1,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,positive,"['Food', 'Location', 'Room', 'Staff']",True,True
+4901,Good host and welcome.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,False
+4924,Good location and exactly what you’d expect from a Travelodge.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,False
+4931,Good location and nice staff.,,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,"['Location', 'Staff']",False,False
+5005,"Good location, 20 minutes from center by bus.",,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,True
+5006,"Good location, a 10 min walk from the train station and a 5 min walk from the center of Salzburg, on a very lively street.",,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],True,True
+5049,"Good location, metro about 10 min walk and Placa Espanya from where airport shuttles leave 25/30 min walk.",,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],True,False
+5131,Good service from staff.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,True
+5169,Good value in Salzburg.,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,positive,['Value'],False,True
+5211,Great bar!,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,positive,['Food'],False,False
+5247,"Great breakfast, perfect location and good beds.",,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,positive,"['Food', 'Location', 'Room']",False,True
+5301,"Great location , good size rooms, friendly helpful staff.",,1,0,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,"['Location', 'Room', 'Staff']",False,False
+5394,Great location in the middle of the old town.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,False
+5568,Great parking options.,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,positive,['Location'],False,False
+5717,Had to fight for free wifi.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,negative,['Facilities'],False,True
+5742,Hairdryer was in the room.,,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Facilities'],True,True
+5775,Have to pay extra for table football in the hallway!,,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Facilities'],True,False
+5863,Historic district.,,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,neutral,"['Location', 'Overall']",True,False
+5934,"Hotel is low so no panoramic view, but this is accepted.",,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,neutral,['Room'],False,False
+5941,Hotel is very badly soundproofed.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,negative,['Room'],True,True
+5974,"Hotel rooms would benefit from some upgrade, also air-conditioning would be nice.",,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,negative,"['Facilities', 'Room']",False,False
+6094,I accept the need to keep costs down may be the reason the room was not serviced during my stay.,,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,neutral,"['Room', 'Value']",False,False
+6135,I booked rooms through booking.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,neutral,['Overall'],False,False
+6208,I didn’t like having to pay for the wifi after I paid for the room.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,negative,['Facilities'],False,False
+6242,I don’t know what it means to check it asap when staying for 2 days.,,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Staff'],True,False
+6252,I don't like that the hotel took the 60 Euro deposit without prior notice and has not yet returned it to my account.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,negative,['Staff'],True,False
+6331,I had to check-in multiple times (due to multiple reservations) and each time it took a good 20-30 minutes.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,negative,['Staff'],True,True
+6332,I had to clean the dust myself.,,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+6437,I liked the professional attitude and great recomandations of the receptionist.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,positive,['Staff'],False,True
+6507,I put there a salad that I bought a day before and next day the fridge wasn't working.,,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Facilities'],True,False
+6613,I was staying in a single room which provided everything I needed.,,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Facilities'],False,True
+6682,I would recomend to pay attention more on the cleanslines of the hotel and rooms.,,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+6691,"I would say that the hotel needs a reconstruction and better maintenance - tiles with holes in the bathroom, an older sewerage system, dirt on carpets, and a little scary elevator.",,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,1,0,negative,"['Facilities', 'Overall', 'Room']",True,True
+6728,If one moves on foot it is not in the most central area that is always at least 1km away.,,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Location'],True,True
+6950,Initial cleaning not adequate.,,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,True
+7008,It did get quite hot in the room and the window only opened very slightly.,,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,True
+7119,It is not worth paying for it.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,negative,['Value'],False,False
+7195,"It was a bit small, but okay for a short stay.",,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,neutral,['Room'],False,False
+7234,It was available at last minute and included breakfast.,,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,positive,"['Food', 'Overall']",False,False
+7249,"It was clean, close to the harbor (where we parked our boat) and very comfortable.",,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,"['Location', 'Room']",False,True
+7336,"It was quite hot while we were there so not having air conditioning made it a little difficult to sleep, but the room did in lude a fan.",,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,neutral,"['Facilities', 'Room']",False,False
+7347,It was standard corporate layout and facilities.,,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,neutral,"['Facilities', 'Overall']",False,False
+7429,It would of been nice to get breakfast included.,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],False,False
+7441,"It’s basically an apartment that rents rooms, not really a hotel, in the 11th floor of an apartment building.",,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,neutral,['Overall'],False,False
+7462,"It’s very clean, new and the room was absolutely beautiful.",,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],False,True
+7509,Its more like a hostel than a hotel.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,negative,['Overall'],False,True
+7547,"Just a place to sleep, and that's all I wanted close to the terminal.",,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,positive,"['Location', 'Overall']",True,True
+7596,Kitchen with utensils and shared fridge for use.,,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Facilities'],True,False
+7720,Large room and bathroom.,,1,0,0,0,1,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,positive,['Room'],True,False
+7757,Late check-in.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,neutral,['Staff'],False,False
+7760,Late for check-in.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,neutral,['Staff'],False,False
+7852,"Little smaller than expected, air conditioning worked well but sometimes made a ticking sound.",,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,neutral,"['Facilities', 'Room']",False,False
+7899,Location - Close to the old town (5-10min walk).,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,True
+7910,Location - Close to the train and airport shuttle bus station.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,False
+7948,"Location and room excellent, very good for value and staff friendly.",,1,0,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,positive,"['Location', 'Room', 'Staff', 'Value']",False,False
+8049,Location is excellent.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,False
+8064,Location is great for airport shuttle and shops.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],True,False
+8067,Location is great in terms of proximity to the old town.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],True,False
+8259,Location was fantastic.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],True,False
+8269,"Location was good, five min walk from metro, but you could also walk into city.",,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,True
+8273,Location was good.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],True,True
+8335,Location was very convinient and staff was very helpful.,,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,"['Location', 'Staff']",False,False
+8446,"Looks a bit like in a hospital, because everything is so white and unfortunately the lid of the toilet had not been cleaned which annoyed me a lot.",,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,negative,"['Overall', 'Room']",False,False
+8448,Lots of breakfast choices.,,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Food'],True,False
+8484,"Loved the bath, room was cleaned so well everyday!",,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,positive,['Room'],False,False
+8581,M despite the check out time being at 12.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,neutral,['Staff'],False,False
+8585,Magnificent view from the room.,,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],False,True
+8641,"Maybe a little inexperienced, but really tried hard and friendly when you ask for something.",,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,['Staff'],False,False
+8697,Minor omissions in the room: the presence of a duvet instead of sheets and blankets.,,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,negative,"['Facilities', 'Room']",True,False
+8701,Miserable check-in line with extremly long waiting time.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,negative,['Staff'],False,False
+8762,"Modern, beautiful, parking.",,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,positive,"['Location', 'Overall']",True,False
+8765,"Modern, good shower.",,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,positive,['Room'],False,False
+8802,Most likely vincci near the beach.,,0,0,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,neutral,['Location'],True,False
+8809,Most of the time it was one of the four elevators in use.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,neutral,['Facilities'],False,False
+8949,Needs more improvement on the details to be a 4 stars hotel.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,neutral,['Value'],False,False
+8976,New bathroom.,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,positive,['Room'],False,True
+9002,"Next to the bed, we found half a box of eaten cookies/chocolates.",,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],False,False
+9028,Nice and comfy pillows.,,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,positive,['Room'],False,False
+9030,Nice and cosy hotel.,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,[],True,False
+9102,Nice cosy hotel.,,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],False,False
+9118,Nice garden and nice breakfast room.,,1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,"['Facilities', 'Food']",False,True
+9121,Nice hangout area also in the corridor.,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,positive,['Overall'],False,False
+9172,"Nice location, reasonable priced.",,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,positive,"['Location', 'Value']",False,True
+9185,Nice people.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,True
+9225,"Nice room, comfortable for a family with 3 small children.",,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,['Room'],False,False
+9237,Nice rooms!,,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],True,False
+9283,Nice to have a bathtub in the room too.,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,positive,['Room'],False,False
+9314,Nicely furnished rooms.,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],False,True
+9354,"No air conditioning and ungenerous on room supplies such as coffee, milk and shampoos.",,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Facilities'],False,False
+9355,No air conditioning at the reception and bar.,,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Facilities'],True,True
+9362,No air conditioning which could be uncomfortable if the weather is too hot.,,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,"['Facilities', 'Room']",False,False
+9453,"No closet, no fridge or minibar.",,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Facilities'],False,False
+9697,"No pressure on the bath tap, the heating system.",,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+9913,Noise from outside air conditioner system.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,negative,['Room'],False,False
+9930,Noise levels on street on Saturday evening.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,negative,['Room'],False,True
+9986,Noisy ventilation fan in bathroom.,,0,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,negative,"['Facilities', 'Room']",False,False
+10000,Not a lot of fresh fruits.,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],True,True
+10014,Not being able to get a coffee at 6.,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],False,False
+10018,Not clean room and very expensive.,,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,negative,['Room'],False,True
+10020,"Not clean, very dirty coach.",,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,True
+10048,"Not enough places to have a lunch or diner but if you're ok with indian pizza, this is not a problem.",,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],True,False
+10098,"Not so good for women, as I don't wash my long hair every day in the shower.",,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,True
+10103,"Not that far from the center, still walkable distance.",,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,neutral,['Location'],True,False
+10131,Not very spacious room.,,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,True
+10180,Old external structure.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,negative,['Overall'],False,True
+10194,Old toilet.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,False
+10223,On the first day our shower was clogged.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+10227,"On the first day, the shower screen was clogged by hair, a night watchman, rude on the verge of incorrect.",,0,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,negative,"['Room', 'Staff']",True,True
+10279,One of the light bulbs was blinking.,,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,False
+10285,One of the oldest movie theaters.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,neutral,['Overall'],False,False
+10367,Only two of the four elevators were in service.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,negative,['Facilities'],False,False
+10403,Our hotel room was really quiet and we got upgraded to the best room on the top floor! ,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0,0,0,0,0,positive,"['Room', 'Staff']",False,False
+10413,Our room and the bathroom were very small (hardly any space for the suitcase).,,0,1,0,0,1,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+10434,"Our room was a bit small, dark and sometimes noisy.",,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,1,negative,['Room'],False,True
+10445,Our room was facing the back and the continuous smell of food was very unpleasant.,,0,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,negative,['Room'],False,False
+10569,Panoramic view.,,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],True,False
+10576,Parking 6€ per night.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,neutral,"['Location', 'Value']",False,False
+10601,Parking for 11€ per day could be reserved directly in front of the house.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,neutral,['Location'],False,False
+10605,Parking for the car should theoretically be right next to the hotel.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,negative,['Location'],False,True
+10606,Parking garage at €15.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,neutral,"['Location', 'Value']",False,False
+10804,"Perfect location, very good breakfast.",,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,"['Food', 'Location']",False,True
+10890,Place is awesome.,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,positive,['Overall'],False,False
+10927,"Polite reception girl, daily towel change staff location.",,1,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,"['Location', 'Room', 'Staff']",True,False
+10940,Pool being smaller than expected based on the pictures.,,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Facilities'],False,True
+10959,Pool not the best but just walked to beach instead.,,0,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,negative,"['Facilities', 'Location']",False,True
+10974,Pool was good with nice view.,,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,positive,"['Facilities', 'Room']",False,True
+10983,Poor air circulation in the hotel.,,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Facilities'],False,True
+11007,Poor drainage in the bath.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,True
+11027,Poor room facilities.,,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Facilities'],False,False
+11063,Possibility to buy somthing to drink and eat.,,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Facilities'],True,False
+11066,Possibility to store luggage after the stay.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,neutral,['Facilities'],True,False
+11068,Practically exceptional both in the price and in the services.,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,positive,"['Overall', 'Value']",True,False
+11072,Preferred a kettle to a coffee maker.,,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Facilities'],True,True
+11112,Private parking in front of the structure (although for a fee).,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,positive,['Location'],False,True
+11151,Proximity to the train station.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,False
+11180,Quiet enough.,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,positive,['Room'],False,False
+11220,"Quite cramped, inconvenient to go to the shower and toilet area.",,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+11261,Really friendly staff who were alway happy to help out.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],True,False
+11297,"Really old rooms, shower head was broken and water was coming out everywhere, really noisy nights when the Gay bar in front of it was open, couldn't sleep untill 3 am!",,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,0,0,0,0,0,1,negative,['Room'],True,False
+11309,Reasonable breakfast and very good location.,,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,"['Food', 'Location']",False,False
+11395,Relatively small rooms.,,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,True
+11465,Right next to the station and walking distance to all town centre attractions.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],True,False
+11526,"Room at the rear with no windows with a view and very noisy, hence couldn’t open the window and room was very stuffy!",,0,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,1,negative,['Room'],False,False
+11560,Room decor is very dated in contrast to the lobby and breakfast room.,,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,negative,"['Food', 'Overall', 'Room']",True,True
+11752,Room was a good size and staff were helpful.,,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,"['Room', 'Staff']",True,True
+11820,"Room was good, had a balcony on the front and despite the area being in the student quarter once the doors were shut, it was really quiet.",,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,positive,['Room'],False,False
+11884,"Room was small, but that was the expectation.",,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,neutral,['Room'],True,False
+11933,Room was very comfortable and clean.,,1,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],False,False
+12093,Rooms dark and dingy.,,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,False
+12112,Rooms like in a youth hostel.,,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Room'],True,False
+12159,Rooms were basic but had everything you needed and were clean and comfortable.,,1,0,0,1,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,"['Facilities', 'Room']",False,False
+12249,Savory breakfast with little variety.,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],False,False
+12265,Seemed to have some rules around baggage storage.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,neutral,['Staff'],False,False
+12307,Shame there was no service on the rooftop or towels.,,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,"['Facilities', 'Staff']",False,True
+12334,Short walk from Metro.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,True
+12393,Shower room was small….,,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,True
+12469,Site and pub noises.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,negative,['Room'],False,False
+12545,Small room and cleanliness leaves something to be desired.,,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+12567,"Small room, no door in the bathroom.",,0,1,0,0,1,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+12606,Smiling and attentive welcome.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,False
+12692,Some staff were unsympathetic of us having a young tired toddler.,,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Staff'],False,False
+12704,Someone was supposed to be there for check-in but she had a process for self check-in.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,negative,['Staff'],False,False
+12744,Spa & breakfast need improvement.,,0,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,"['Facilities', 'Food']",False,False
+12812,"Spacious room, location near old Naples.",,1,0,0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,"['Location', 'Room']",False,True
+12974,Staff is SO helpful!!,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,False
+12981,Staff is very friendly and helpful.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,False
+13015,Staff really helpful.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,False
+13038,Staff very friendly & attentive.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],True,False
+13093,Staff was friendly but not overly so.,,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,neutral,['Staff'],True,False
+13125,Staff was really welcoming and helpful.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,False
+13154,Staff was very nice and polite and the cleaning less.,,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,"['Room', 'Staff']",False,False
+13238,Staff were unhelpful and not very friendly.,,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Staff'],False,False
+13240,Staff were very attentive and helpful.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,False
+13301,Staircase inside the rooms not very safe especially if there are children.,,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+13338,Street side rooms quite noisy.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,negative,['Room'],False,True
+13416,Super location by the sea.,,1,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,False
+13417,Super location to start downtown Copenhagen!,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,False
+13439,"Super tiny room and bathroom, questionable cleanliness (no hairdryer in 2022).",,0,1,0,1,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,"['Facilities', 'Room']",False,True
+13529,Thai restaurant is outrageously over-priced.,,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,negative,"['Food', 'Value']",False,False
+13549,That the sink didn't drain.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+13571,"The 2nd room we had was a family room, you couldn't swing a cat it was that small.",,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,True
+13612,"The accommodation is simple and clean, but right on a very large street so you can't open the window.",,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,1,neutral,['Room'],False,False
+13704,The area around the hotel is one big construction site.,,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Location'],False,False
+13711,The area is central but a bit noisy.,,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,neutral,"['Location', 'Room']",False,False
+13740,"The attention, service, buffet and hotel quality were perfect.",,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,positive,"['Food', 'Overall', 'Staff']",False,False
+13867,The bathroom had a weird smell.,,0,1,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+13881,"The bathroom has a glass door into the bedroom, and an outer window with no curtains.",,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+13896,"The bathroom is atrocious, even dangerous.",,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,False
+13922,The bathroom is really dirty.,,0,1,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,True
+13983,The bathroom was a bit outdated but everything was working fine so it was not a problem for us.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,neutral,['Room'],True,False
+14298,The beds were comfortable and the breakfast was delicious.,,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,positive,"['Food', 'Room']",False,False
+14311,The beds were really nice.,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,positive,['Room'],False,True
+14332,The best part of the WC toilet that it has built in bidet type.,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,positive,['Room'],False,True
+14338,The big balcony was empty not even a chair.,,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Facilities'],False,False
+14378,The breakfast buffet was amazing.,,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Food'],False,False
+14392,The breakfast consists of a pastry and a drink at the cafe next door.,,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Food'],True,False
+14538,"The breakfast vas very normal, nothing special about it.",,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Food'],False,False
+14546,The breakfast was a little confusing but I think that was just us.,,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Food'],False,False
+14594,The breakfast was good too - and the service extremely friendly.,,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,"['Food', 'Staff']",True,False
+14638,The breakfast was poor and with low quality ingredients.,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],False,False
+14657,"The breakfast was served in the bar/coffee shop at the corner, it was OK, but not gorgeous.",,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],False,False
+14699,The breakfast was very poor.,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],False,False
+14743,The building is somehow oldfashioned and you can feel that a lot in the elevators.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,negative,"['Facilities', 'Overall']",False,False
+14760,"The bunk beds are uncomfortable, there is no air conditioning and on hot days like we have had it has been terrible.",,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,negative,"['Facilities', 'Room']",False,False
+14782,The carpet is fluffy.,,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Room'],False,False
+14827,The checkin process is non-traditional.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,neutral,['Staff'],False,False
+14979,The continental breakfast buffet was fantastic.,,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Food'],False,False
+14985,"The cost of 10 euros per day, on the website is 10 euros overall, for cleaning the animal (allowed).",,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,negative,"['Facilities', 'Overall', 'Room']",False,True
+14996,The curtain does not cover the window.,,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,False
+15051,The diningroom was very small but there was an open space beside it and as there was torrential rain that morning it couldn't be used.,,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],False,False
+15070,The door to the toilet is directly opposite the bed and does not close properly and does not lock.,,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,True
+15093,The double was two single beds attached that in sleep separated.,,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,negative,['Room'],False,True
+15137,"The employees are the best they have! I highlight Vera and Diego, but also the others, and those in charge of breakfast.",,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,False
+15197,The extra bed was quite hard.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+15199,The extra pay for breakfast was not worth it.,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,negative,"['Food', 'Value']",True,True
+15245,The fact that the elevator works for €0.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,neutral,['Facilities'],False,False
+15459,The highlight is the restaurant bar on the 9th floor with a view.,,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,positive,"['Food', 'Room']",False,True
+15478,The hosts are nice and helpful.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,True
+15513,The hotel has a good location.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],True,True
+15555,The hotel is about a 20 minute brisk walk from town in a quiet residential and newer neighborhood.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,True
+15561,The hotel is brand new and offers modern facilities.,,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,positive,"['Facilities', 'Overall']",False,True
+15565,"The hotel is centrally located, close to attractions and convenient transportation.",,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,False
+15652,The hotel is quiet even if you can easily hear the neighbors slamming the door (as in many hotels).,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,positive,['Room'],False,False
+15742,The hotel parking costs 16 euro.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,neutral,['Location'],False,False
+15748,The hotel pre-charges you the full price of your stay one week in advance.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,neutral,['Staff'],False,False
+15758,The hotel room was very clean and tidy!,,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],False,False
+15761,The hotel seemed closed when I arrived.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,neutral,['Staff'],False,False
+15818,The hotel was undergoing refurbishment.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,neutral,['Overall'],False,False
+15819,The hotel was very clean and in very good condition.,,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],False,False
+15827,The hotel was very modern.,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,positive,['Overall'],True,False
+15903,"The keys to the door had a snack of bunches left in the map at the entrance so everything was very unsafe, but it wasn't working.",,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,"['Facilities', 'Room']",False,False
+15939,"The large common living space in the floor of the rooms so that you can have a coffee or tea, read, use the computer or gather is, in my opinion, a real plus of the Hotel.",,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Facilities'],False,True
+15943,The last night we got a less comfortable room than we had the first two days.,,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,False
+16045,The location and the room wasn't bad either.,,0,0,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,"['Location', 'Room']",False,False
+16122,The location is directly opposite of a night club.,,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Location'],True,False
+16259,"The location is perfect to get to know Napoles, you can walk to everywhere.",,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,False
+16314,The location is very central.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,False
+16356,The location near via Toledo.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],True,True
+16361,The location of the B&B is ideal for exploring Napoli.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],True,False
+16367,The location of the hotel in a side street ensures relative peace.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],True,True
+16386,The location of the hotel is not great.,,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Location'],False,False
+16398,The location of the hotel made it an easy walk all around old town and the castle.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],True,False
+16473,The location was extremely difficult to locate because there were no signs anywhere.,,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Location'],True,True
+16645,"The major thing we didn't like is the noise we sometimes hear from the rooms next to us, we once heard a very clear knock from our neighbors.",,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,negative,['Room'],False,False
+16655,The market within walking distance.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,False
+16704,The metro station is a bit far.,,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Location'],False,False
+16708,The metro was just a short walk away so easy access to the city.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,False
+16777,The noise in the street that goes on at night (glass collection).,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,negative,['Room'],True,False
+16822,"The only flaw is the bathroom fixtures, limestone problems.",,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+16915,The parking (paying) is a plus.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,negative,['Location'],False,False
+16928,The parking is so small if you have a big car like ours.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,negative,['Location'],False,True
+17032,The place needs some upgrading.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,negative,['Overall'],True,False
+17091,The pool is the best.,,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Facilities'],False,True
+17102,The pool on the roof is a solid highlight of the hotel.,,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Facilities'],True,True
+17191,The property is central so it could get loud at night and early in the morning.,,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,neutral,"['Location', 'Room']",False,False
+17266,The reception is variable depending on the staff present.,,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,neutral,['Staff'],False,False
+17275,"The reception of a hostel: which was is in fact the best part of my stay since is young, relaxed and well decorated with books.",,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,positive,"['Overall', 'Staff']",False,False
+17425,The room could be bigger.,,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Room'],True,False
+17430,"The room could use a refurb, with mold all over the bathroom, and on the bedroom ceiling.",,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,negative,['Room'],False,True
+17438,The room did not match available photos.,,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,True
+17469,The room had a bad smell.,,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,True
+17548,"The room is extremely dark, even when it is sunny outside, you are obliged to put the lights on.",,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+17557,"The room is modern and well maintained, nice bed and red led lights in the wall.",,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,positive,['Room'],False,True
+17582,"The room is quite artsy, the ceilings are nice and high.",,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,positive,"['Overall', 'Room']",True,True
+17606,"The room is spacious, the bed very comfortable.",,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,positive,['Room'],True,True
+17607,"The room is super nice, spacious and comfortable, you can tell that the decoration is thought of.",,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,positive,"['Overall', 'Room']",True,False
+17712,The room was a bit dark.,,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,True
+17714,"The room was a bit grubby, it needs a fresh lick of paint and updating.",,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,negative,"['Overall', 'Room']",True,False
+17738,The room was a little dated but comfortable.,,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,['Room'],False,True
+17752,The room was also boiling hot and the air con didn't work.,,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,"['Facilities', 'Room']",False,False
+17764,The room was amazing.,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],False,True
+17770,The room was at the top.,,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Room'],True,False
+17935,The room was lovely with a big window and small balcony.,,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,['Room'],False,True
+17959,The room was nice and cozy.,,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],True,True
+18002,"The room was not very clean, wooden floor very dusty.",,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,False
+18034,The room was quiet despite being in the main tourist area.,,1,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,positive,"['Location', 'Room']",True,True
+18096,"The room was small, but that is what we booked.",,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,neutral,['Room'],True,False
+18115,The room was spacious and clean.,,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],False,False
+18225,The room was very loud as the window was towards the main street and the windows did close probably.,,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,negative,['Room'],False,False
+18241,The room was very quiet despite the city center.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,positive,"['Location', 'Room']",False,False
+18267,The room was very thin.,,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,False
+18272,The room was very well designed.,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],False,False
+18344,The rooms are adjoining you hear the noises.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,negative,['Room'],False,False
+18397,The rooms are oldish and rusty.,,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+18426,The rooms are tiny.,,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,False
+18496,"The Rooms was alright , it was just normal.",,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Room'],False,False
+18535,The rooms were really clean and comfortable.,,1,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],False,False
+18602,"The services there was no water or any soft drink in the fridge, the lady of the structure I have never seen, I have always dealt with the cleaning lady who was very kind but and helpful.",,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,negative,"['Facilities', 'Staff']",True,False
+18627,The shower curtain in the bathroom was missing.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,True
+18667,"The shower has not been cleaned for a long time and there was a noticeable dampness in the whole room and we had to open the door to the balcony with effort, a little, so that there was ventilation.",,0,1,0,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+18761,The showerhead was very small.,,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,True
+18770,The shuttle service is interesting and they also drop you off at your room (because the reception is not in the same place).,,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,positive,"['Facilities', 'Staff']",False,False
+18818,The sky bar was lovely.,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,positive,['Food'],False,False
+18926,"The square in front of the hotel is a little bit noisy, but during the winter is not a problem, of course.",,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,neutral,"['Location', 'Room']",True,False
+18943,The staff are exceptionally nice and helpful and the hotel itself is very clean.,,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,"['Room', 'Staff']",True,False
+18944,The staff are friendly and helpful.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,False
+18954,The staff are really friendly.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,True
+18974,"The staff at the property are very friendly and nice, the room was tiny but compared to the value of money and location I can't complain.",,1,0,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,positive,"['Location', 'Room', 'Staff', 'Value']",True,True
+19025,"The staff is amazing and kind, good and fresh breakfast.",,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,"['Food', 'Staff']",False,False
+19143,The staff said they replaced the shower and fixed the issue but they did not so we asked to be moved to another room with a balcony.,,0,0,1,0,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,neutral,"['Room', 'Staff']",False,False
+19269,The staff was very friendly and the hotel is located in the city center!,,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,"['Location', 'Staff']",False,False
+19283,The staff was very helpful!!!,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],True,False
+19328,The staff were all very friendly.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,False
+19339,The staff were awesome.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,True
+19343,The staff were excellent.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,False
+19346,The staff were extraordinary.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],True,False
+19418,"The staff were very friendly and helpful, the breakfast was good.",,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,"['Food', 'Staff']",False,True
+19530,The surrounding area was a building site.,,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Location'],False,False
+19600,"The toilet is so stinky, even with the ventilator on, it still stinks.",,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,False
+19617,The toilet was missing a toilet brush.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+19645,The traffic in the street of the hotel is a little bit noisy.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,negative,['Room'],False,False
+19661,The treatment of the staff.,,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Staff'],True,False
+19743,The view from the balcony on castel dell'ovo.,,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Room'],False,False
+19753,The view from the room was at the emergency stair and it was uncomfortable even to open the window.,,0,1,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+19755,The view from the room was just construction.,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,True
+19795,The view was great and the room spacious.,,1,0,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,['Room'],False,False
+20001,"There are 5 guest rooms in the building itself - they are located in a high-rise building (apartment block), on the 11th floor.",,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,neutral,"['Overall', 'Room']",True,False
+20021,There are no glasses or equipment to make tea.,,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Facilities'],False,True
+20035,There are various connections for electronic devices and in the bathroom a hair-dryer is available.,,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,positive,"['Facilities', 'Room']",True,True
+20114,There is hardly any choice and more sweet than salty.,,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Food'],False,False
+20156,There is no parking and you have to park in a car park located 500m away.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,negative,['Location'],True,True
+20203,There is student vibe in the locality because of the university.,,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Location'],False,False
+20386,There was no phone connection anywhere in the room.,,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,False
+20412,There was no windows.,,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+20439,"There was some noise from the other people in the building, and from the people taking the stairs and the elevator.",,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,negative,['Room'],False,False
+20530,They also have a private underground parking for EUR 16/night which is reasonably priced compared to other parking spaces in Barcelona.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,negative,['Location'],True,False
+20550,They could be more careful in clean the room.,,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,True
+20555,They denied to so a early check in even though I had requested it several days in advance and I traveled with my 4 yr old daughter.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,negative,['Staff'],True,False
+20602,They have a bar can be used by anyone in the street.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,neutral,['Food'],False,False
+20665,They went out of their way to give us a large quiet room.,,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,positive,['Room'],True,True
+20667,They were available and so helpful.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,True
+20682,"Thin walls"", hearing every word from the corridor, when a door is closed, even a slight vibration can be felt.",,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,negative,['Room'],False,True
+20685,"Thin walls, from the next room you could hear other guests coughing, and when they turned on the music in the morning.",,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,negative,['Room'],True,False
+20688,Thin walls--I could hear my next door neighbor talking on the phone.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,negative,['Room'],False,False
+20727,This meant you had to empty your own bin which is a bit much.,,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Facilities'],False,False
+20756,Tickets can be bought on the bus or at the hotel.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,neutral,['Overall'],False,False
+20832,Toilets could be better.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,True
+20857,Too far from the city center.,,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Location'],False,True
+20996,Two separate beds.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,neutral,['Room'],False,False
+20997,Two shared beds.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,neutral,['Room'],False,False
+21072,Unfortunately we also found hair on the bed.,,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],True,False
+21134,Unpainted ceiling in the room.,,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+21187,Very bad soundproofing of the room.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,negative,['Room'],False,False
+21190,Very basic but value for money.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,neutral,['Value'],False,False
+21219,Very central.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],True,True
+21220,Very centrally located.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,True
+21458,"Very friendly and helpful staff, despite the language difficulties (little English from them and little Spanish from us) everything went well.",,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,True
+21478,Very friendly reception team.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,positive,['Staff'],False,False
+21479,Very friendly reception.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],True,True
+21496,"Very friendly staff, a great, informal welcome.",,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],True,True
+21580,Very good location for touring the fortress.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,False
+21586,"Very good location of the hotel, about 700 m from the cathedral square.",,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],True,True
+21688,Very kind receptionists all the time.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,False
+21746,Very nice and comfortable room.,,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],True,True
+21752,Very nice and helpful staff!,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,False
+21776,Very nice hotel in a calm area of Barcelona.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],False,True
+21828,"Very nice staff, good breakfast!",,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,positive,"['Food', 'Staff']",False,False
+21878,Very old and neglected building.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,negative,['Overall'],False,False
+21894,"Very polite, courteous and helpful staff.",,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,True
+21897,Very poor breakfast.,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],False,False
+21923,Very quiet in room.,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,positive,['Room'],False,False
+22115,Walking distance to old town is about 5 minutes.,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Location'],True,False
+22234,We arrived to be met by very friendly reception staff who upgraded our room.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,False
+22265,We came at 16:00 and we were told after waiting a bit that the room isn’t ready.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,negative,['Staff'],False,False
+22269,We checked in after their reception was closed.,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,positive,['Staff'],True,True
+22301,"We did not have any slippers, shower cap.",,0,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,negative,"['Facilities', 'Room']",False,False
+22316,We didn’t see any staff or other guests in the hotel so felt more like an AirBnB.,,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,negative,"['Overall', 'Staff']",True,True
+22348,We feel it’s a regular occurrence that they ‘overbook’ and just send guests across to the other location at the same €€.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,negative,"['Staff', 'Value']",False,False
+22362,We found ourselves in unsanitary conditions! The bed covers had stains and all the pillows.,,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,negative,['Room'],False,True
+22363,We found the breakfast average.,,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Food'],False,False
+22412,"We had a street side room and really extremely noisy, avoid the street side absolutely.",,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,negative,['Room'],False,False
+22529,"We paid for the wifi in our room (costs 3,70 euros per day) but the quality was so poor that we could hardly use it.",,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,negative,"['Facilities', 'Value']",False,True
+22562,"We stayed at two different rooms, and in both we had issues with the pillows.",,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,negative,['Room'],True,False
+22582,"We unexpectedly had a terrace attached to our room, which was very cool.",,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Room'],True,False
+22606,We were given extra sheets which we folded as a pillow.,,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,negative,"['Facilities', 'Room']",False,True
+22658,We would have liked a fridge or tea and coffee in room.,,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Facilities'],False,False
+22719,"Well-kept property, comfortable, excellent services, convenient parking.",,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,positive,"['Location', 'Overall', 'Room', 'Staff']",False,False
+22724,Went to the pool and was wanting to recharge our phones.,,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Facilities'],False,True
+22750,"When I made the reservation it said that breakfast was buffet style and when we went we were given three vouchers to go to a cafe around the hotel and breakfast was very limited, a sweet and a coffee.",,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],True,True
+22761,"When we arrived I found a French bed, much smaller.",,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,negative,['Room'],False,True
+22810,Wi-Fi did not work in the room.,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,negative,['Facilities'],False,False
+22815,Wifi garage for 10 euros.,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,neutral,"['Facilities', 'Value']",False,False
+22884,Windows not clean with dusty rugs.,,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Room'],False,False
+22901,"With appropriate information in advance and kind manners everyone understands any situation, but it is extremely unpleasant to be shouted in the phone at 8am on a saturday morning for any changes in your reservation.",,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,negative,['Staff'],True,False
+22943,Wonderful staff.,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,positive,['Staff'],False,True
+22979,Would have like breakfast to be included in price.,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],True,True
+22988,Would of been nice to have tea and coffee in room.,,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,neutral,['Facilities'],False,False
+22996,"Yes, it is probably common for entire Spain/Barcelona, but we got really cold after staying in the apartment and walking by windy Barcelona.",,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,negative,['Overall'],False,False
+23078,You had to pay for breakfast directly on site!,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,negative,['Food'],False,True
+23099,You hear the noise of the street and it does not improve the heat much because the room received all the sun in the afternoon.,,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,negative,['Room'],True,False

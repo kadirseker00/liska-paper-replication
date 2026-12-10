@@ -7,3 +7,9 @@ and place `Hotel_Reviews.csv` in `data/score_evaluation/`.
 
 The raw file is only needed to rebuild the corpus with notebook 01 and to run
 `sensitivity_analysis.py`. All other steps run from the derived files in `outputs/`.
+
+For `exp_hrast_validation.py`, download **Hotel Reviews: Aspects, Sentiments and Topics
+(HRAST)** (Kaggle, licence CC BY-NC 4.0) from
+<https://www.kaggle.com/datasets/costastziouvas/hotel-reviews-aspects-sentiments-and-topics>
+and place `HRAST.csv` in `data/absa/`. The raw file is not redistributed here; the
+sampled sentences and their labels are in `outputs/hrast_validation/` (CC BY-NC 4.0).

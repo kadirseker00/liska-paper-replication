@@ -16,6 +16,7 @@ The source code of the Liska platform itself is **not** included. Liska is a com
 | `02_llm_panel_annotation.ipynb` | Draws the stratified 100-sentence sample and labels it with the three-model annotator panel (Claude 3.5 Haiku, GPT-4o-mini and Llama 3.3 70B via OpenRouter, temperature 0). Output: `outputs/annotated.csv`. |
 | `eval_agreement_vs_panel.py` | Reproduces Table 1 (pairwise Cohen's κ, n = 81). Scores Gemini, VADER, RoBERTa and BART-MNLI against the panel majority vote (Table 2: κ, accuracy, macro-F1, 2,000 bootstrap resamples). |
 | `exp_context_granularity.py` | Granularity-versus-context test (Sect. 4.2): re-scores 712 sentences of 150 reviews with `gemini-3.5-flash` (OpenRouter, temperature 0, December 2026) in three conditions: sentence in isolation, whole review, and whole review with `Liked:`/`Disliked:` markers. Segmentation is held fixed. Raw responses and results are in `outputs/context_experiment/`. |
+| `exp_hrast_validation.py` | Validation against human labels and further tests on HRAST (Booking.com sentences of 42 hotels in four cities, human-labelled): the pipeline instruction with `gemini-3.5-flash` and with the open-weight Llama 3.3 70B, the panel prompt with GPT-4o-mini and Llama 3.3 70B, VADER and RoBERTa, on a stratified sample of 500 sentences (κ, accuracy, prevalence-weighted accuracy, macro-P/R/F1, bootstrap CIs); repeated runs (Fleiss' κ); evidence spans with a deletion test; log-odds of the polarity labels of the Fig. 4 corpus; per-call latency, including 50 whole reviews sent sequentially. All calls via OpenRouter, temperature 0, December 2026. Raw responses (with per-attempt latency) and results are in `outputs/hrast_validation/`. |
 | `sensitivity_analysis.py` | Sensitivity of the manually specified parameters (Sect. 3.7): prior weight m of R_bayes, sentiment threshold, time weights of R_time (1,492 hotels of the 515K corpus), and window/threshold of the anomaly detector. No API calls. Output: `outputs/sensitivity_results.json`. Needs the raw 515K file (see `data/README.md`). |
 | `make_scoring_illustration.py` | Figure illustrating the three scores (R_avg, R_bayes, R_time) on the synthetic scenarios of the article. Output: `figures/scoring_illustration.{pdf,png}`. |
 | `make_real_figures.py` | Regenerates the sentiment trajectory, half-donut, Sankey, review-level conflict matrix, and dashboard KPI strip from the review corpus. The sentiment threshold is τ_sent = ±0.2. |
@@ -28,7 +29,7 @@ The source code of the Liska platform itself is **not** included. Liska is a com
 
 - **Source:** *515K Hotel Reviews Data in Europe* (Booking.com reviews, Kaggle, CC0: Public Domain). See `data/README.md`.
 - **Corpus:** two London hotels (Copthorne Tara Hotel London Kensington, Britannia International Hotel Canary Wharf), August 2015 to August 2017: 8,367 reviews and 27,295 sentences.
-- **Human annotation:** none. All reference labels come from the LLM annotator panel.
+- **Human annotation:** none for the 515K corpus; reference labels there come from the LLM annotator panel. Human labels are used only through **HRAST** (*Hotel Reviews: Aspects, Sentiments and Topics*, Kaggle, CC BY-NC 4.0; see `data/README.md`).
 
 ## Reproduce
 
@@ -40,6 +41,7 @@ python -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python make_real_figures.py         # real-data figures
 .venv/bin/python exp_context_granularity.py --analyse   # context test, from the cached responses
 .venv/bin/python sensitivity_analysis.py      # parameter sensitivity (needs the raw 515K file)
+HF_HUB_OFFLINE=1 .venv/bin/python exp_hrast_validation.py --analyse   # HRAST tests, from the cached responses (needs HRAST.csv)
 .venv/bin/python make_scoring_illustration.py # three-score illustration
 ```
 
@@ -47,4 +49,4 @@ Re-running the LLM calls (notebooks 01 and 02, or `exp_context_granularity.py` w
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Derived data follow the CC0 licence of the source dataset.
+Code: MIT (see `LICENSE`). Derived data of the 515K corpus follow the CC0 licence of the source dataset. Files in `outputs/hrast_validation/` contain sentences from HRAST and are shared under its licence, CC BY-NC 4.0 (attribution: *Hotel Reviews: Aspects, Sentiments and Topics*, Kaggle, https://www.kaggle.com/datasets/costastziouvas/hotel-reviews-aspects-sentiments-and-topics; non-commercial use only).
