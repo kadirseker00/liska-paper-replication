@@ -1,0 +1,333 @@
+{
+  "A_prior_weight_m": {
+    "n_hotels": 1492,
+    "volume_quantiles": {
+      "p10": 48.0,
+      "p25": 90.0,
+      "p50": 194.0,
+      "p75": 428.0,
+      "p90": 835.4000000000005
+    },
+    "by_m": {
+      "25": {
+        "lambda_at_p10": 0.342,
+        "lambda_at_p25": 0.217,
+        "lambda_at_p50": 0.114,
+        "lambda_at_p75": 0.055,
+        "lambda_at_p90": 0.029,
+        "share_hotels_lambda_gt_half": 3.2
+      },
+      "50": {
+        "lambda_at_p10": 0.51,
+        "lambda_at_p25": 0.357,
+        "lambda_at_p50": 0.205,
+        "lambda_at_p75": 0.105,
+        "lambda_at_p90": 0.056,
+        "share_hotels_lambda_gt_half": 10.6
+      },
+      "100": {
+        "lambda_at_p10": 0.676,
+        "lambda_at_p25": 0.526,
+        "lambda_at_p50": 0.34,
+        "lambda_at_p75": 0.189,
+        "lambda_at_p90": 0.107,
+        "share_hotels_lambda_gt_half": 27.6
+      },
+      "200": {
+        "lambda_at_p10": 0.806,
+        "lambda_at_p25": 0.69,
+        "lambda_at_p50": 0.508,
+        "lambda_at_p75": 0.318,
+        "lambda_at_p90": 0.193,
+        "share_hotels_lambda_gt_half": 51.3
+      },
+      "400": {
+        "lambda_at_p10": 0.893,
+        "lambda_at_p25": 0.816,
+        "lambda_at_p50": 0.673,
+        "lambda_at_p75": 0.483,
+        "lambda_at_p90": 0.324,
+        "share_hotels_lambda_gt_half": 72.9
+      }
+    }
+  },
+  "B_sentiment_threshold": {
+    "n_annotated": 81,
+    "n_corpus_sentences": 27295,
+    "by_tau": {
+      "0.1": {
+        "same_tau_for_panel": {
+          "n": 81,
+          "kappa": 0.917,
+          "macro_f1": 0.907
+        },
+        "panel_labels_fixed": {
+          "n": 81,
+          "kappa": 0.897,
+          "macro_f1": 0.889
+        },
+        "corpus_label_pct": {
+          "negative": 53.4,
+          "neutral": 7.7,
+          "positive": 38.9
+        }
+      },
+      "0.15": {
+        "same_tau_for_panel": {
+          "n": 81,
+          "kappa": 0.917,
+          "macro_f1": 0.907
+        },
+        "panel_labels_fixed": {
+          "n": 81,
+          "kappa": 0.897,
+          "macro_f1": 0.889
+        },
+        "corpus_label_pct": {
+          "negative": 53.3,
+          "neutral": 7.8,
+          "positive": 38.9
+        }
+      },
+      "0.2": {
+        "same_tau_for_panel": {
+          "n": 81,
+          "kappa": 0.918,
+          "macro_f1": 0.915
+        },
+        "panel_labels_fixed": {
+          "n": 81,
+          "kappa": 0.918,
+          "macro_f1": 0.915
+        },
+        "corpus_label_pct": {
+          "negative": 51.7,
+          "neutral": 10.7,
+          "positive": 37.7
+        }
+      },
+      "0.25": {
+        "same_tau_for_panel": {
+          "n": 81,
+          "kappa": 0.918,
+          "macro_f1": 0.915
+        },
+        "panel_labels_fixed": {
+          "n": 81,
+          "kappa": 0.918,
+          "macro_f1": 0.915
+        },
+        "corpus_label_pct": {
+          "negative": 51.6,
+          "neutral": 10.7,
+          "positive": 37.7
+        }
+      },
+      "0.3": {
+        "same_tau_for_panel": {
+          "n": 81,
+          "kappa": 0.88,
+          "macro_f1": 0.887
+        },
+        "panel_labels_fixed": {
+          "n": 81,
+          "kappa": 0.939,
+          "macro_f1": 0.938
+        },
+        "corpus_label_pct": {
+          "negative": 49.5,
+          "neutral": 14.2,
+          "positive": 36.4
+        }
+      }
+    }
+  },
+  "C_time_weights": {
+    "n_hotels": 1492,
+    "age_months_max": 24,
+    "share_reviews_by_band_pct": {
+      "0-12": 52.5,
+      "13-24": 47.5,
+      ">24": 0.0
+    },
+    "step_vs": {
+      "R_avg": {
+        "kendall_tau": 0.993,
+        "mean_abs_diff": 0.003,
+        "max_abs_diff": 0.026,
+        "share_abs_diff_ge_0.05_pct": 0.0
+      },
+      "exp_hl6": {
+        "kendall_tau": 0.89,
+        "mean_abs_diff": 0.043,
+        "max_abs_diff": 0.48,
+        "share_abs_diff_ge_0.05_pct": 30.8
+      },
+      "exp_hl12": {
+        "kendall_tau": 0.944,
+        "mean_abs_diff": 0.021,
+        "max_abs_diff": 0.221,
+        "share_abs_diff_ge_0.05_pct": 9.2
+      },
+      "exp_hl24": {
+        "kendall_tau": 0.975,
+        "mean_abs_diff": 0.01,
+        "max_abs_diff": 0.092,
+        "share_abs_diff_ge_0.05_pct": 0.7
+      }
+    },
+    "largest_step_minus_avg": {
+      "Majestic Hotel Spa": -0.026,
+      "Victoria Palace Hotel": -0.022,
+      "Villa Eugenie": -0.021
+    },
+    "corpus_hotels": {
+      "Copthorne Tara Hotel London Kensington": {
+        "R_avg": 4.047,
+        "step": 4.048,
+        "exp_hl6": 4.053,
+        "exp_hl12": 4.051,
+        "exp_hl24": 4.05
+      },
+      "Britannia International Hotel Canary Wharf": {
+        "R_avg": 3.413,
+        "step": 3.412,
+        "exp_hl6": 3.407,
+        "exp_hl12": 3.412,
+        "exp_hl24": 3.413
+      }
+    }
+  },
+  "D_anomaly_detector": {
+    "Copthorne Tara Hotel London Kensington": {
+      "n_days": 731,
+      "grid": {
+        "w7_theta1.5": {
+          "flagged_days": 100,
+          "of_which_spikes": 77,
+          "flagged_pct_of_days": 13.7
+        },
+        "w7_theta2.0": {
+          "flagged_days": 26,
+          "of_which_spikes": 21,
+          "flagged_pct_of_days": 3.6
+        },
+        "w7_theta2.5": {
+          "flagged_days": 1,
+          "of_which_spikes": 1,
+          "flagged_pct_of_days": 0.1
+        },
+        "w7_theta3.0": {
+          "flagged_days": 0,
+          "of_which_spikes": 0,
+          "flagged_pct_of_days": 0.0
+        },
+        "w14_theta1.5": {
+          "flagged_days": 86,
+          "of_which_spikes": 72,
+          "flagged_pct_of_days": 11.8
+        },
+        "w14_theta2.0": {
+          "flagged_days": 31,
+          "of_which_spikes": 31,
+          "flagged_pct_of_days": 4.2
+        },
+        "w14_theta2.5": {
+          "flagged_days": 13,
+          "of_which_spikes": 13,
+          "flagged_pct_of_days": 1.8
+        },
+        "w14_theta3.0": {
+          "flagged_days": 1,
+          "of_which_spikes": 1,
+          "flagged_pct_of_days": 0.1
+        },
+        "w28_theta1.5": {
+          "flagged_days": 76,
+          "of_which_spikes": 67,
+          "flagged_pct_of_days": 10.4
+        },
+        "w28_theta2.0": {
+          "flagged_days": 32,
+          "of_which_spikes": 32,
+          "flagged_pct_of_days": 4.4
+        },
+        "w28_theta2.5": {
+          "flagged_days": 11,
+          "of_which_spikes": 11,
+          "flagged_pct_of_days": 1.5
+        },
+        "w28_theta3.0": {
+          "flagged_days": 5,
+          "of_which_spikes": 5,
+          "flagged_pct_of_days": 0.7
+        }
+      }
+    },
+    "Britannia International Hotel Canary Wharf": {
+      "n_days": 731,
+      "grid": {
+        "w7_theta1.5": {
+          "flagged_days": 92,
+          "of_which_spikes": 76,
+          "flagged_pct_of_days": 12.6
+        },
+        "w7_theta2.0": {
+          "flagged_days": 36,
+          "of_which_spikes": 32,
+          "flagged_pct_of_days": 4.9
+        },
+        "w7_theta2.5": {
+          "flagged_days": 3,
+          "of_which_spikes": 3,
+          "flagged_pct_of_days": 0.4
+        },
+        "w7_theta3.0": {
+          "flagged_days": 0,
+          "of_which_spikes": 0,
+          "flagged_pct_of_days": 0.0
+        },
+        "w14_theta1.5": {
+          "flagged_days": 71,
+          "of_which_spikes": 62,
+          "flagged_pct_of_days": 9.7
+        },
+        "w14_theta2.0": {
+          "flagged_days": 39,
+          "of_which_spikes": 39,
+          "flagged_pct_of_days": 5.3
+        },
+        "w14_theta2.5": {
+          "flagged_days": 19,
+          "of_which_spikes": 19,
+          "flagged_pct_of_days": 2.6
+        },
+        "w14_theta3.0": {
+          "flagged_days": 4,
+          "of_which_spikes": 4,
+          "flagged_pct_of_days": 0.5
+        },
+        "w28_theta1.5": {
+          "flagged_days": 69,
+          "of_which_spikes": 60,
+          "flagged_pct_of_days": 9.4
+        },
+        "w28_theta2.0": {
+          "flagged_days": 36,
+          "of_which_spikes": 36,
+          "flagged_pct_of_days": 4.9
+        },
+        "w28_theta2.5": {
+          "flagged_days": 17,
+          "of_which_spikes": 17,
+          "flagged_pct_of_days": 2.3
+        },
+        "w28_theta3.0": {
+          "flagged_days": 9,
+          "of_which_spikes": 9,
+          "flagged_pct_of_days": 1.2
+        }
+      }
+    }
+  }
+}

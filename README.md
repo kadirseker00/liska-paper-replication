@@ -16,6 +16,8 @@ The source code of the Liska platform itself is **not** included. Liska is a com
 | `02_llm_panel_annotation.ipynb` | Draws the stratified 100-sentence sample and labels it with the three-model annotator panel (Claude 3.5 Haiku, GPT-4o-mini and Llama 3.3 70B via OpenRouter, temperature 0). Output: `outputs/annotated.csv`. |
 | `eval_agreement_vs_panel.py` | Reproduces Table 1 (pairwise Cohen's κ, n = 81). Scores Gemini, VADER, RoBERTa and BART-MNLI against the panel majority vote (Table 2: κ, accuracy, macro-F1, 2,000 bootstrap resamples). |
 | `exp_context_granularity.py` | Granularity-versus-context test (Sect. 4.2): re-scores 712 sentences of 150 reviews with `gemini-3.5-flash` (OpenRouter, temperature 0, December 2026) in three conditions: sentence in isolation, whole review, and whole review with `Liked:`/`Disliked:` markers. Segmentation is held fixed. Raw responses and results are in `outputs/context_experiment/`. |
+| `sensitivity_analysis.py` | Sensitivity of the manually specified parameters (Sect. 3.7): prior weight m of R_bayes, sentiment threshold, time weights of R_time (1,492 hotels of the 515K corpus), and window/threshold of the anomaly detector. No API calls. Output: `outputs/sensitivity_results.json`. Needs the raw 515K file (see `data/README.md`). |
+| `make_scoring_illustration.py` | Figure illustrating the three scores (R_avg, R_bayes, R_time) on the synthetic scenarios of the article. Output: `figures/scoring_illustration.{pdf,png}`. |
 | `make_real_figures.py` | Regenerates the real-data sentiment figures (trajectory, half-donut, Sankey, conflict matrix) with the article's threshold τ_sent = ±0.2. |
 | `03_real_data_figures.ipynb` | The original exploratory notebook for the dashboard figures. It uses a ±0.07 display threshold. Columns `_response` and `_booking_rating` are **synthetic proxies** (random, seed 42) used only for the KPI dashboard mock-up. The revised article's sentiment figures come from `make_real_figures.py`. |
 | `04_synthetic_illustrations.ipynb` | Synthetic illustration figures (no real data). |
@@ -37,6 +39,8 @@ python -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python eval_agreement_vs_panel.py   # Tables 1 and 2
 .venv/bin/python make_real_figures.py         # real-data figures
 .venv/bin/python exp_context_granularity.py --analyse   # context test, from the cached responses
+.venv/bin/python sensitivity_analysis.py      # parameter sensitivity (needs the raw 515K file)
+.venv/bin/python make_scoring_illustration.py # three-score illustration
 ```
 
 Re-running the LLM calls (notebooks 01 and 02, or `exp_context_granularity.py` without `--analyse`) needs `GEMINI_API_KEY` and `OPENROUTER_API_KEY` in a `.env` file (see `.env.example`). LLM outputs can change between model versions, so re-annotation may not match the shared labels exactly.
