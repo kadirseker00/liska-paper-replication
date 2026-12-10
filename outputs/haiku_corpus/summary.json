@@ -1,0 +1,43 @@
+{
+ "model_requested": "claude-haiku-5-5",
+ "models_returned": [
+  "claude-haiku-5-5"
+ ],
+ "params": {
+  "max_tokens": 8000,
+  "thinking": {
+   "type": "adaptive"
+  },
+  "output_config": {
+   "effort": "medium"
+  }
+ },
+ "reviews_total": 8367,
+ "reviews_empty_skipped": 13,
+ "reviews_parsed": 8354,
+ "reviews_failed_after_retries": 0,
+ "reviews_with_no_sentences": 57,
+ "sentences": 28822,
+ "requests_total": 8356,
+ "requests_by_type": {
+  "succeeded": 8356
+ },
+ "stop_reasons": {
+  "end_turn": 8356
+ },
+ "input_tokens": 3544545,
+ "output_tokens": 7790417,
+ "cost_usd_batch": 2.1248,
+ "batches": [
+  {
+   "attempt": 1,
+   "n": 8354,
+   "collected": true
+  },
+  {
+   "attempt": 2,
+   "n": 2,
+   "collected": true
+  }
+ ]
+}

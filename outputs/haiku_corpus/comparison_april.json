@@ -1,0 +1,49 @@
+{
+ "label_rule": "positive if sigma > 0.2, negative if sigma < -0.2, else neutral (strict inequalities)",
+ "sentences": {
+  "april_gemini25": 27295,
+  "haiku55": 28822
+ },
+ "mean_sentences_per_review": {
+  "april_gemini25": 3.27,
+  "haiku55": 3.47
+ },
+ "reviews_in_both": 8295,
+ "reviews_same_sentence_count": 6388,
+ "reviews_same_sentence_count_pct": 77.0,
+ "polarity_on_same_segmentation": {
+  "n_sentences": 19075,
+  "agreement": 0.942,
+  "kappa": 0.901,
+  "pearson_r": 0.973
+ },
+ "polarity_share": {
+  "april_gemini25": {
+   "negative": 0.517,
+   "positive": 0.377,
+   "neutral": 0.107
+  },
+  "haiku55": {
+   "negative": 0.522,
+   "positive": 0.378,
+   "neutral": 0.1
+  }
+ },
+ "haiku_reviews_without_sentences": 57,
+ "haiku_reviews_without_sentences_examples": [
+  "Everything",
+  "Everything. No",
+  "Working",
+  "Everything",
+  "Everything",
+  "Everything",
+  "Every thing",
+  "Everything",
+  "Everything",
+  "Everything"
+ ],
+ "non_english_sentences": {
+  "april_gemini25": 24,
+  "haiku55": 29
+ }
+}

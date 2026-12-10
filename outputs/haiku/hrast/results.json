@@ -1,0 +1,908 @@
+{
+  "gold": "HRAST human labels (Kaggle, CC BY-NC 4.0)",
+  "n_pool_after_cleaning": 23094,
+  "population_share": {
+    "positive": 0.5112,
+    "negative": 0.4546,
+    "neutral": 0.0343
+  },
+  "sample": {
+    "positive": 200,
+    "negative": 200,
+    "neutral": 100
+  },
+  "threshold": 0.2,
+  "calls": {
+    "explain|anthropic/claude-haiku-5-5": {
+      "n": 150,
+      "parsed": 150,
+      "mean_cost_usd": 3e-05,
+      "total_cost_usd": 0.004
+    },
+    "panel|meta-llama/llama-3.3-70b-instruct": {
+      "n": 500,
+      "parsed": 499,
+      "mean_cost_usd": 0.00024,
+      "total_cost_usd": 0.122
+    },
+    "panel|openai/gpt-4o-mini": {
+      "n": 500,
+      "parsed": 500,
+      "mean_cost_usd": 7e-05,
+      "total_cost_usd": 0.035
+    },
+    "pipe|anthropic/claude-haiku-5-5": {
+      "n": 1088,
+      "parsed": 1087,
+      "mean_cost_usd": 0.00014,
+      "total_cost_usd": 0.158
+    },
+    "pipe|meta-llama/llama-3.3-70b-instruct": {
+      "n": 2500,
+      "parsed": 2489,
+      "mean_cost_usd": 0.00025,
+      "total_cost_usd": 0.626
+    }
+  },
+  "sentiment_vs_human": {
+    "Liska (Claude Haiku 5.5)": {
+      "n": 500,
+      "kappa": 0.759,
+      "kappa_ci95": [
+        0.711,
+        0.806
+      ],
+      "accuracy": 0.848,
+      "macro_precision": 0.819,
+      "macro_recall": 0.798,
+      "macro_f1": 0.805,
+      "macro_f1_ci95": [
+        0.765,
+        0.842
+      ],
+      "per_class": {
+        "negative": {
+          "precision": 0.849,
+          "recall": 0.925,
+          "f1-score": 0.885,
+          "support": 200
+        },
+        "neutral": {
+          "precision": 0.705,
+          "recall": 0.55,
+          "f1-score": 0.618,
+          "support": 100
+        },
+        "positive": {
+          "precision": 0.902,
+          "recall": 0.92,
+          "f1-score": 0.911,
+          "support": 200
+        }
+      },
+      "coverage": 500,
+      "prevalence_weighted_accuracy": 0.91,
+      "confusion": {
+        "negative": {
+          "negative": 185,
+          "neutral": 31,
+          "positive": 2
+        },
+        "neutral": {
+          "negative": 9,
+          "neutral": 55,
+          "positive": 14
+        },
+        "positive": {
+          "negative": 6,
+          "neutral": 14,
+          "positive": 184
+        }
+      }
+    },
+    "Liska (Llama 3.3 70B)": {
+      "n": 499,
+      "kappa": 0.764,
+      "kappa_ci95": [
+        0.715,
+        0.812
+      ],
+      "accuracy": 0.85,
+      "macro_precision": 0.821,
+      "macro_recall": 0.812,
+      "macro_f1": 0.815,
+      "macro_f1_ci95": [
+        0.776,
+        0.852
+      ],
+      "per_class": {
+        "negative": {
+          "precision": 0.921,
+          "recall": 0.875,
+          "f1-score": 0.897,
+          "support": 200
+        },
+        "neutral": {
+          "precision": 0.689,
+          "recall": 0.62,
+          "f1-score": 0.653,
+          "support": 100
+        },
+        "positive": {
+          "precision": 0.854,
+          "recall": 0.94,
+          "f1-score": 0.895,
+          "support": 199
+        }
+      },
+      "coverage": 499,
+      "prevalence_weighted_accuracy": 0.899,
+      "confusion": {
+        "negative": {
+          "negative": 175,
+          "neutral": 13,
+          "positive": 2
+        },
+        "neutral": {
+          "negative": 18,
+          "neutral": 62,
+          "positive": 10
+        },
+        "positive": {
+          "negative": 7,
+          "neutral": 25,
+          "positive": 187
+        }
+      }
+    },
+    "Panel prompt: GPT-4o-mini": {
+      "n": 500,
+      "kappa": 0.768,
+      "kappa_ci95": [
+        0.718,
+        0.814
+      ],
+      "accuracy": 0.848,
+      "macro_precision": 0.829,
+      "macro_recall": 0.845,
+      "macro_f1": 0.829,
+      "macro_f1_ci95": [
+        0.791,
+        0.863
+      ],
+      "per_class": {
+        "negative": {
+          "precision": 0.926,
+          "recall": 0.87,
+          "f1-score": 0.897,
+          "support": 200
+        },
+        "neutral": {
+          "precision": 0.601,
+          "recall": 0.83,
+          "f1-score": 0.697,
+          "support": 100
+        },
+        "positive": {
+          "precision": 0.96,
+          "recall": 0.835,
+          "f1-score": 0.893,
+          "support": 200
+        }
+      },
+      "coverage": 500,
+      "prevalence_weighted_accuracy": 0.851,
+      "confusion": {
+        "negative": {
+          "negative": 174,
+          "neutral": 13,
+          "positive": 1
+        },
+        "neutral": {
+          "negative": 23,
+          "neutral": 83,
+          "positive": 32
+        },
+        "positive": {
+          "negative": 3,
+          "neutral": 4,
+          "positive": 167
+        }
+      }
+    },
+    "Panel prompt: Llama 3.3 70B": {
+      "n": 499,
+      "kappa": 0.769,
+      "kappa_ci95": [
+        0.719,
+        0.816
+      ],
+      "accuracy": 0.852,
+      "macro_precision": 0.821,
+      "macro_recall": 0.822,
+      "macro_f1": 0.821,
+      "macro_f1_ci95": [
+        0.782,
+        0.857
+      ],
+      "per_class": {
+        "negative": {
+          "precision": 0.865,
+          "recall": 0.905,
+          "f1-score": 0.885,
+          "support": 199
+        },
+        "neutral": {
+          "precision": 0.657,
+          "recall": 0.67,
+          "f1-score": 0.663,
+          "support": 100
+        },
+        "positive": {
+          "precision": 0.942,
+          "recall": 0.89,
+          "f1-score": 0.915,
+          "support": 200
+        }
+      },
+      "coverage": 499,
+      "prevalence_weighted_accuracy": 0.889,
+      "confusion": {
+        "negative": {
+          "negative": 180,
+          "neutral": 26,
+          "positive": 2
+        },
+        "neutral": {
+          "negative": 15,
+          "neutral": 67,
+          "positive": 20
+        },
+        "positive": {
+          "negative": 4,
+          "neutral": 7,
+          "positive": 178
+        }
+      }
+    },
+    "VADER": {
+      "n": 500,
+      "kappa": 0.405,
+      "kappa_ci95": [
+        0.348,
+        0.462
+      ],
+      "accuracy": 0.594,
+      "macro_precision": 0.661,
+      "macro_recall": 0.607,
+      "macro_f1": 0.572,
+      "macro_f1_ci95": [
+        0.529,
+        0.614
+      ],
+      "per_class": {
+        "negative": {
+          "precision": 0.923,
+          "recall": 0.36,
+          "f1-score": 0.518,
+          "support": 200
+        },
+        "neutral": {
+          "precision": 0.324,
+          "recall": 0.67,
+          "f1-score": 0.436,
+          "support": 100
+        },
+        "positive": {
+          "precision": 0.735,
+          "recall": 0.79,
+          "f1-score": 0.761,
+          "support": 200
+        }
+      },
+      "coverage": 500,
+      "prevalence_weighted_accuracy": 0.59,
+      "confusion": {
+        "negative": {
+          "negative": 72,
+          "neutral": 5,
+          "positive": 1
+        },
+        "neutral": {
+          "negative": 99,
+          "neutral": 67,
+          "positive": 41
+        },
+        "positive": {
+          "negative": 29,
+          "neutral": 28,
+          "positive": 158
+        }
+      }
+    },
+    "RoBERTa": {
+      "n": 500,
+      "kappa": 0.555,
+      "kappa_ci95": [
+        0.499,
+        0.611
+      ],
+      "accuracy": 0.7,
+      "macro_precision": 0.723,
+      "macro_recall": 0.7,
+      "macro_f1": 0.68,
+      "macro_f1_ci95": [
+        0.639,
+        0.719
+      ],
+      "per_class": {
+        "negative": {
+          "precision": 0.925,
+          "recall": 0.555,
+          "f1-score": 0.694,
+          "support": 200
+        },
+        "neutral": {
+          "precision": 0.378,
+          "recall": 0.7,
+          "f1-score": 0.491,
+          "support": 100
+        },
+        "positive": {
+          "precision": 0.867,
+          "recall": 0.845,
+          "f1-score": 0.856,
+          "support": 200
+        }
+      },
+      "coverage": 500,
+      "prevalence_weighted_accuracy": 0.708,
+      "confusion": {
+        "negative": {
+          "negative": 111,
+          "neutral": 9,
+          "positive": 0
+        },
+        "neutral": {
+          "negative": 84,
+          "neutral": 70,
+          "positive": 31
+        },
+        "positive": {
+          "negative": 5,
+          "neutral": 21,
+          "positive": 169
+        }
+      }
+    }
+  },
+  "panel_gpt_vs_llama_kappa": 0.853,
+  "panel_agreed_subset_vs_human": {
+    "n": 451,
+    "accuracy": 0.889
+  },
+  "category_hit_rate_vs_human_aspects": {
+    "Liska (Claude Haiku 5.5)": {
+      "n": 494,
+      "hit_rate": 0.757,
+      "n_single_aspect": 378,
+      "hit_rate_single_aspect": 0.733
+    },
+    "Liska (Llama 3.3 70B)": {
+      "n": 498,
+      "hit_rate": 0.747,
+      "n_single_aspect": 383,
+      "hit_rate_single_aspect": 0.731
+    },
+    "Panel prompt: GPT-4o-mini": {
+      "n": 499,
+      "hit_rate": 0.862,
+      "n_single_aspect": 383,
+      "hit_rate_single_aspect": 0.883
+    },
+    "Panel prompt: Llama 3.3 70B": {
+      "n": 498,
+      "hit_rate": 0.882,
+      "n_single_aspect": 383,
+      "hit_rate_single_aspect": 0.896
+    }
+  },
+  "self_consistency": [
+    {
+      "model": "anthropic/claude-haiku-5-5",
+      "runs": 3,
+      "n_sentences": 150,
+      "fleiss_kappa": 0.934,
+      "mean_pairwise_cohen_kappa": 0.934,
+      "min_pairwise_cohen_kappa": 0.923,
+      "unanimous_label_pct": 94.0,
+      "identical_score_pct": 45.3,
+      "mean_score_sd": 0.0286,
+      "max_score_range": 0.3
+    },
+    {
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "runs": 5,
+      "n_sentences": 491,
+      "fleiss_kappa": 0.983,
+      "mean_pairwise_cohen_kappa": 0.983,
+      "min_pairwise_cohen_kappa": 0.974,
+      "unanimous_label_pct": 98.0,
+      "identical_score_pct": 78.6,
+      "mean_score_sd": 0.022,
+      "max_score_range": 0.65
+    }
+  ],
+  "accuracy_per_run": {
+    "anthropic/claude-haiku-5-5": [
+      0.847,
+      0.853,
+      0.847
+    ],
+    "meta-llama/llama-3.3-70b-instruct": [
+      0.85,
+      0.849,
+      0.849,
+      0.847,
+      0.849
+    ]
+  },
+  "pipe_multi_segment_pct": {
+    "anthropic/claude-haiku-5-5": 1.8,
+    "meta-llama/llama-3.3-70b-instruct": 1.4
+  },
+  "explain": {
+    "n_requested": 150,
+    "n_parsed": 150,
+    "explain_label_vs_pipeline_label_agreement": 0.953,
+    "explain_label_vs_human": 0.913,
+    "n_spans": 223,
+    "spans_verbatim_pct": 100.0,
+    "spans_verbatim_case_insensitive_pct": 100.0,
+    "polar_with_evidence_pct": 100.0,
+    "evidence_word_share_median": 0.533,
+    "evidence_words_median": 4.0,
+    "top_evidence_words_positive": [
+      [
+        "good",
+        16
+      ],
+      [
+        "nice",
+        15
+      ],
+      [
+        "location",
+        12
+      ],
+      [
+        "friendly",
+        8
+      ],
+      [
+        "helpful",
+        7
+      ],
+      [
+        "staff",
+        6
+      ],
+      [
+        "clean",
+        4
+      ],
+      [
+        "comfortable",
+        4
+      ],
+      [
+        "view",
+        4
+      ],
+      [
+        "breakfast",
+        4
+      ],
+      [
+        "really",
+        4
+      ],
+      [
+        "new",
+        3
+      ],
+      [
+        "great",
+        3
+      ],
+      [
+        "quiet",
+        3
+      ],
+      [
+        "bed",
+        3
+      ],
+      [
+        "free",
+        3
+      ],
+      [
+        "close",
+        2
+      ],
+      [
+        "old",
+        2
+      ],
+      [
+        "walk",
+        2
+      ],
+      [
+        "metro",
+        2
+      ]
+    ],
+    "top_evidence_words_negative": [
+      [
+        "not",
+        15
+      ],
+      [
+        "no",
+        9
+      ],
+      [
+        "small",
+        8
+      ],
+      [
+        "noisy",
+        5
+      ],
+      [
+        "bit",
+        4
+      ],
+      [
+        "dirty",
+        4
+      ],
+      [
+        "breakfast",
+        4
+      ],
+      [
+        "more",
+        3
+      ],
+      [
+        "good",
+        3
+      ],
+      [
+        "shower",
+        3
+      ],
+      [
+        "clean",
+        3
+      ],
+      [
+        "poor",
+        3
+      ],
+      [
+        "like",
+        2
+      ],
+      [
+        "hostel",
+        2
+      ],
+      [
+        "quite",
+        2
+      ],
+      [
+        "hot",
+        2
+      ],
+      [
+        "better",
+        2
+      ],
+      [
+        "carpets",
+        2
+      ],
+      [
+        "elevator",
+        2
+      ],
+      [
+        "minutes",
+        2
+      ]
+    ],
+    "negative_evidence_with_negator_pct": 33.3,
+    "deletion_test": {
+      "del_evidence": {
+        "n": 116,
+        "label_changed_pct": 91.4,
+        "to_neutral_pct": 86.2,
+        "flipped_polarity_pct": 5.2,
+        "mean_abs_score_drop": 0.588
+      },
+      "del_random": {
+        "n": 115,
+        "label_changed_pct": 25.2,
+        "to_neutral_pct": 22.6,
+        "flipped_polarity_pct": 2.6,
+        "mean_abs_score_drop": 0.175
+      },
+      "paired": {
+        "n": 115,
+        "evidence_changed_pct": 91.3,
+        "random_changed_pct": 25.2
+      }
+    }
+  },
+  "log_odds_fig4_corpus": {
+    "positive": [
+      {
+        "term": "location",
+        "z": 20.92,
+        "n_pos": 1150,
+        "n_neg": 18
+      },
+      {
+        "term": "good",
+        "z": 17.44,
+        "n_pos": 983,
+        "n_neg": 94
+      },
+      {
+        "term": "staff",
+        "z": 16.69,
+        "n_pos": 1194,
+        "n_neg": 247
+      },
+      {
+        "term": "great",
+        "z": 13.92,
+        "n_pos": 557,
+        "n_neg": 24
+      },
+      {
+        "term": "friendly",
+        "z": 13.58,
+        "n_pos": 529,
+        "n_neg": 22
+      },
+      {
+        "term": "helpful",
+        "z": 13.41,
+        "n_pos": 522,
+        "n_neg": 24
+      },
+      {
+        "term": "excellent",
+        "z": 12.71,
+        "n_pos": 427,
+        "n_neg": 3
+      },
+      {
+        "term": "comfortable",
+        "z": 10.64,
+        "n_pos": 367,
+        "n_neg": 32
+      },
+      {
+        "term": "nice",
+        "z": 9.63,
+        "n_pos": 301,
+        "n_neg": 26
+      },
+      {
+        "term": "clean",
+        "z": 9.19,
+        "n_pos": 326,
+        "n_neg": 50
+      },
+      {
+        "term": "tube",
+        "z": 8.66,
+        "n_pos": 272,
+        "n_neg": 35
+      },
+      {
+        "term": "kensington",
+        "z": 8.47,
+        "n_pos": 200,
+        "n_neg": 5
+      },
+      {
+        "term": "lovely",
+        "z": 8.4,
+        "n_pos": 185,
+        "n_neg": 0
+      },
+      {
+        "term": "close",
+        "z": 7.63,
+        "n_pos": 197,
+        "n_neg": 20
+      },
+      {
+        "term": "station",
+        "z": 7.54,
+        "n_pos": 181,
+        "n_neg": 14
+      }
+    ],
+    "negative": [
+      {
+        "term": "not",
+        "z": -13.08,
+        "n_pos": 66,
+        "n_neg": 816
+      },
+      {
+        "term": "poor",
+        "z": -7.36,
+        "n_pos": 1,
+        "n_neg": 205
+      },
+      {
+        "term": "bit",
+        "z": -6.84,
+        "n_pos": 8,
+        "n_neg": 199
+      },
+      {
+        "term": "tired",
+        "z": -6.71,
+        "n_pos": 1,
+        "n_neg": 171
+      },
+      {
+        "term": "no",
+        "z": -6.63,
+        "n_pos": 64,
+        "n_neg": 326
+      },
+      {
+        "term": "small",
+        "z": -6.07,
+        "n_pos": 13,
+        "n_neg": 176
+      },
+      {
+        "term": "noisy",
+        "z": -6.07,
+        "n_pos": 2,
+        "n_neg": 144
+      },
+      {
+        "term": "dated",
+        "z": -5.31,
+        "n_pos": 4,
+        "n_neg": 118
+      },
+      {
+        "term": "old",
+        "z": -5.24,
+        "n_pos": 5,
+        "n_neg": 118
+      },
+      {
+        "term": "didn",
+        "z": -5.22,
+        "n_pos": 22,
+        "n_neg": 162
+      },
+      {
+        "term": "little",
+        "z": -5.09,
+        "n_pos": 20,
+        "n_neg": 152
+      },
+      {
+        "term": "wifi",
+        "z": -5.08,
+        "n_pos": 33,
+        "n_neg": 182
+      },
+      {
+        "term": "work",
+        "z": -5.06,
+        "n_pos": 5,
+        "n_neg": 111
+      },
+      {
+        "term": "expensive",
+        "z": -4.98,
+        "n_pos": 4,
+        "n_neg": 105
+      },
+      {
+        "term": "bathroom",
+        "z": -4.96,
+        "n_pos": 33,
+        "n_neg": 177
+      }
+    ],
+    "n": {
+      "positive": 5583,
+      "negative": 4890,
+      "neutral": 1216
+    },
+    "category_polarity_share": {
+      "Facilities": {
+        "negative": 0.5,
+        "neutral": 0.105,
+        "positive": 0.395
+      },
+      "Food": {
+        "negative": 0.446,
+        "neutral": 0.111,
+        "positive": 0.443
+      },
+      "Location": {
+        "negative": 0.204,
+        "neutral": 0.115,
+        "positive": 0.681
+      },
+      "Overall": {
+        "negative": 0.756,
+        "neutral": 0.065,
+        "positive": 0.179
+      },
+      "Room": {
+        "negative": 0.578,
+        "neutral": 0.092,
+        "positive": 0.329
+      },
+      "Staff": {
+        "negative": 0.216,
+        "neutral": 0.045,
+        "positive": 0.74
+      },
+      "Value": {
+        "negative": 0.504,
+        "neutral": 0.089,
+        "positive": 0.407
+      }
+    },
+    "category_n": {
+      "Room": 3779,
+      "Location": 2432,
+      "Staff": 1452,
+      "Food": 1447,
+      "Facilities": 784,
+      "Overall": 772,
+      "Value": 236
+    }
+  },
+  "latency": {
+    "whole review | anthropic/claude-haiku-5-5": {
+      "n": 50,
+      "median_s": 4.66,
+      "p90_s": 6.18,
+      "mean_s": 4.67,
+      "max_s": 9.11,
+      "median_input_chars": 156,
+      "median_completion_tokens": 966.5,
+      "median_reasoning_tokens": null,
+      "n_with_retries": 0,
+      "dates": [
+        "2026-12-11"
+      ],
+      "concurrent_requests": [
+        1
+      ]
+    }
+  }
+}
