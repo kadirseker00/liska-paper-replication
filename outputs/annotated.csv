@@ -1,0 +1,101 @@
+sentence_idx,sentence,stratum,gemini_sentiment,gemini_category,gemini_topic,claude_sentiment,claude_sentiment_label,claude_category,claude_topic,gpt_sentiment,gpt_sentiment_label,gpt_category,gpt_topic,llama_sentiment,llama_sentiment_label,llama_category,llama_topic
+0,The hotel itself was lovely and very clean.,positive,0.8,Room,Hotel cleanliness,0.6,positive,Overall,hotel cleanliness,0.6,positive,Room,cleanliness,0.8,positive,Room,cleanliness
+1,Very clean and tidy great location in the city,positive,0.85,Room,Cleanliness,0.6,positive,Location,city location,0.6,positive,Overall,cleanliness and location,0.8,positive,Location,city location
+2,Staff very kind and friendly they gave us an upgrade free for my friends birthday,positive,0.9,Room,Staff room upgrade,0.8,positive,Staff,staff friendliness,0.9,positive,Staff,kindness and friendliness,0.8,positive,Staff,staff kindness
+3,Staff were very friendly and very helpful,positive,0.8,Staff,Staff friendliness,0.8,positive,Staff,staff attitude,0.8,positive,Staff,friendliness and helpfulness,0.8,positive,Staff,staff service
+4,the bed was very comfy the staff were very helpfull.,positive,0.8,Room,bed comfort,0.7,positive,Room,bed comfort,0.6,positive,Overall,bed comfort and staff help,0.8,positive,Room,bed comfort
+5,Nice coffee shop in foyer,positive,0.6,Facilities,Coffee shop amenity,0.4,positive,Facilities,coffee shop,0.3,positive,Facilities,coffee shop quality,0.5,positive,Food,coffee shop
+6,Everything was as it should be.,positive,0.6,,,0.3,positive,Overall,general experience,0.2,neutral,Overall,general experience,0.5,positive,Overall,general experience
+7,I liked the lounge that you could enjoy the view of the river.,positive,0.7,Location,Lounge river view,0.5,positive,Facilities,lounge river view,0.5,positive,Facilities,lounge view,0.8,positive,Facilities,lounge view
+8,view is nice,positive,0.7,Room,Room view,0.5,positive,Room,room view,0.3,positive,Overall,nice view,0.5,positive,Room,room view
+9,The staff were pleasant welcoming and helpful,positive,0.9,Staff,Staff,0.7,positive,Staff,staff interaction,0.6,positive,Staff,staff friendliness,0.8,positive,Staff,staff service
+10,will definitely stay again,positive,0.9,Room,Future stay intention,0.8,positive,Overall,repeat stay intention,0.8,positive,Overall,overall experience,0.8,positive,Overall,return intention
+11,Great room.,positive,0.9,Room,Room quality,0.7,positive,Room,room quality,0.6,positive,Room,room quality,0.8,positive,Room,room quality
+12,Great location for visiting O2 Arena,positive,1.0,Location,Location,0.5,positive,Location,proximity to O2 Arena,0.5,positive,Location,proximity to O2 Arena,0.8,positive,Location,proximity to O2
+13,Staff was extremely friendly and helpful.,positive,0.9,Staff,Staff friendliness,0.8,positive,Staff,staff attitude,0.9,positive,Staff,friendliness and helpfulness,0.8,positive,Staff,staff service
+14,Nice location.,positive,0.8,Location,Location,0.5,positive,Location,hotel location,0.3,positive,Location,location quality,0.5,positive,Location,location quality
+15,Nice and cool,positive,0.7,,,0.4,positive,Room,room temperature,0.3,positive,Room,room temperature,0.5,positive,Room,room temperature
+16,Good value for money.,positive,0.8,Value,Value for money,0.5,positive,Value,price satisfaction,0.5,positive,Value,value for money,0.8,positive,Value,price value
+17,brilliant location,positive,0.8,Location,Location,0.8,positive,Location,hotel location,0.6,positive,Location,location quality,0.8,positive,Location,location quality
+18,I got away with eating bacon with just a fork the food itself was lovely though perfect way to start a busy day on your feet in the capital,positive,0.8,Food,Food Quality,0.6,positive,Food,breakfast quality,0.5,positive,Food,breakfast quality,0.6,positive,Food,breakfast quality
+19,We will certainly stay again.,positive,0.9,Room,Future stay intention,0.7,positive,Overall,repeat visit intention,0.6,positive,Overall,overall experience,0.8,positive,Overall,return stay
+20,Hotel perfect for a city break,positive,0.7,Facilities,Hotel suitability,0.7,positive,Overall,city break experience,0.5,positive,Overall,city break suitability,0.8,positive,Overall,city break
+21,Ohhh Parking available Very handy.,positive,0.7,Location,Parking availability,0.4,positive,Location,parking availability,0.5,positive,Location,parking availability,0.8,positive,Location,parking availability
+22,Good location.,positive,0.8,Location,Location,0.5,positive,Location,hotel location,0.3,positive,Location,location quality,0.5,positive,Location,location
+23,Bar staff excellent.,positive,0.8,Staff,Bar staff quality,0.8,positive,Staff,bar service,0.8,positive,Staff,bar staff service,0.8,positive,Staff,bar staff
+24,The location was very good and it had parking,positive,0.8,Location,Location parking,0.5,positive,Location,parking availability,0.4,positive,Location,parking availability,0.8,positive,Location,parking availability
+25,the staff were very helpful and friendly,positive,0.8,Staff,Staff service,0.8,positive,Staff,staff attitude,0.8,positive,Staff,helpfulness and friendliness,0.8,positive,Staff,staff service
+26,1 Location was great,positive,0.8,Location,Location,0.5,positive,Location,hotel location,0.5,positive,Location,location quality,0.8,positive,Location,location quality
+27,The bed was comfy the armchairs also,positive,0.7,Room,Bed comfort,0.4,positive,Room,bed comfort,0.5,positive,Room,bed comfort,0.8,positive,Room,bed comfort
+28,Friendly.,positive,0.9,Staff,Staff friendliness,0.5,positive,Staff,staff attitude,0.5,positive,Staff,staff friendliness,0.8,positive,Staff,staff friendliness
+29,excellent breakfast,positive,0.9,Food,Breakfast quality,0.8,positive,Food,breakfast quality,0.8,positive,Food,breakfast quality,0.8,positive,Food,breakfast quality
+30,Good choice of food available for breakfast.,positive,0.8,Food,Food choice breakfast,0.5,positive,Food,breakfast variety,0.5,positive,Food,breakfast variety,0.8,positive,Food,breakfast options
+31,close proximity to canary wharf.,positive,0.6,Location,Location Proximity,0.3,positive,Location,location convenience,0.1,neutral,Location,proximity to attractions,0.5,positive,Location,proximity
+32,While the room furniture and decor is a little dated it didn t tarnish our stay,positive,0.3,Room,Room furniture decor,0.3,positive,Room,room decor,0.1,neutral,Room,furniture and decor,0.1,neutral,Room,room decor
+33,convenience take away food available good quality and value,positive,0.9,Food,Take away food,0.6,positive,Food,take away food quality,0.5,positive,Food,take away food quality,0.8,positive,Food,take away food
+34,The staff are without exception friendly and go out of their way to help you,positive,1.0,Staff,Staff helpfulness,0.8,positive,Staff,staff helpfulness,0.9,positive,Staff,staff friendliness,0.8,positive,Staff,staff friendliness
+35,Check in wasn t a problem arrived there round 4pm and there were only a couple of people in front of us,positive,0.7,Overall,Check-in efficiency,0.3,positive,Staff,check in process,0.2,neutral,Staff,check-in process,0.1,neutral,Staff,check-in process
+36,The warmest welcome at reception an assurance that the room was quiet located away from lifts tube station,positive,0.9,Facilities,reception service,0.6,positive,Staff,reception welcome,0.3,positive,Staff,reception welcome,0.8,positive,Staff,reception welcome
+37,Excellent location and really helpful and pleasant staff,positive,0.9,Staff,Staff quality,0.8,positive,Location,hotel location and staff,0.8,positive,Overall,location and staff,0.8,positive,Overall,staff and location
+38,Excellent service Friendly and courteous staff Well appointed room.,positive,0.9,Value,Service quality,0.8,positive,Staff,staff friendliness,0.9,positive,Overall,service quality,0.8,positive,Overall,hotel service
+39,excellent breakfast vast hoies avalale of hot and cold and stewed fruits.,positive,0.9,Food,Breakfast variety,0.8,positive,Food,breakfast variety,0.6,positive,Food,breakfast variety,0.8,positive,Food,breakfast quality
+40,That we had to leave our lovely suite,negative,-0.4,,,0.4,positive,Room,suite quality,-0.3,negative,Room,suite experience,-0.5,negative,Room,leaving room
+41,very rude staff,negative,-1.0,Staff,Staff behavior,-0.8,negative,Staff,staff attitude,-0.8,negative,Staff,staff rudeness,-0.8,negative,Staff,staff behavior
+42,The fridge did not work however as we were staying only 1 night did not report this,negative,-0.6,Food,Refrigerator functionality,-0.3,negative,Room,room appliance functionality,-0.1,neutral,Facilities,fridge functionality,-0.5,negative,Room,fridge issue
+43,The bedding smelled and I had spread my clothes over the bed to be able to sleep.,negative,-0.9,Room,Bedding cleanliness,-0.7,negative,Room,bed cleanliness,-0.6,negative,Room,bedding cleanliness,-0.8,negative,Room,bed cleanliness
+44,breakfast was poorly maintained,negative,-0.6,Food,Breakfast maintenance,-0.6,negative,Food,breakfast quality,-0.5,negative,Food,breakfast quality,-0.8,negative,Food,breakfast quality
+45,I fail to see how this hotel can say it s a 4,negative,-0.7,Location,Hotel rating,-0.8,negative,Overall,hotel rating,-0.6,negative,Overall,hotel rating,-0.8,negative,Overall,hotel rating
+46,The bathroom needs to be renovated,negative,-0.7,Room,Bathroom condition,-0.5,negative,Room,bathroom condition,-0.5,negative,Room,bathroom condition,-0.8,negative,Room,bathroom condition
+47,Could not get reception on phone for ages,negative,-0.6,Facilities,Reception Accessibility,-0.6,negative,Facilities,phone reception,-0.5,negative,Staff,phone reception issues,-0.8,negative,Facilities,wifi reception
+48,If they can t afford a refurb just change the beds,negative,-0.6,Room,Bed condition,-0.6,negative,Room,bed quality,-0.3,negative,Room,bed quality,-0.6,negative,Room,bed comfort
+49,Horrible smell from aircon,negative,-0.9,Overall,Aircon smell,-0.8,negative,Room,air conditioning odor,-0.8,negative,Room,air conditioning smell,-0.8,negative,Room,aircon smell
+50,The hotel was old worn and run down,negative,-0.8,Room,Hotel condition,-0.8,negative,Room,hotel condition,-0.6,negative,Overall,hotel condition,-0.8,negative,Room,hotel condition
+51,Waited 30 minutes for a pizza to be told ran out of cheese,negative,-0.9,Food,Food item availability,-0.7,negative,Food,pizza availability,-0.6,negative,Food,pizza availability,-0.8,negative,Food,pizza availability
+52,Very poor internet service,negative,-0.9,Facilities,Internet service,-0.8,negative,Facilities,wifi quality,-0.6,negative,Facilities,internet service,-0.8,negative,Facilities,wifi service
+53,The bed I slept in was making a funny noise each time I turned in the night,negative,-0.6,Room,Bed noise,-0.4,negative,Room,bed noise,-0.3,negative,Room,bed noise,-0.6,negative,Room,bed comfort
+54,Poor wifi connection,negative,-0.8,Room,wifi connection,-0.7,negative,Facilities,wifi connection,-0.5,negative,Facilities,wifi connection,-0.8,negative,Facilities,wifi connection
+55,Requires update of restaurants and rooms,negative,-0.7,Facilities,Hotel facilities,-0.3,negative,Overall,hotel needs improvement,-0.3,negative,Overall,need for updates,-0.5,negative,Overall,hotel update
+56,Breakfast was not available until 0700 which was too late for us,negative,-0.6,Food,Breakfast availability time,-0.4,negative,Food,breakfast timing,-0.3,negative,Food,breakfast availability,-0.6,negative,Food,breakfast hours
+57,Very disappointed in staff communication and made things difficult to book 1.,negative,-0.9,Staff,Staff communication,-0.8,negative,Staff,booking communication,-0.6,negative,Staff,staff communication,-0.8,negative,Staff,communication
+58,have experienced better quality bacon and egg,negative,-0.6,Food,Breakfast bacon egg quality,-0.4,negative,Food,breakfast quality,-0.3,negative,Food,breakfast quality,-0.6,negative,Food,breakfast quality
+59,Shabby rooms,negative,-0.8,Room,Rooms condition,-0.7,negative,Room,room condition,-0.6,negative,Room,room condition,-0.8,negative,Room,room condition
+60,the shower wasnt working properly,negative,-0.6,Room,Shower functionality,-0.5,negative,Room,shower functionality,-0.5,negative,Facilities,shower functionality,-0.8,negative,Room,shower functionality
+61,Holding 200 for a week after checkout,negative,-0.6,Overall,deposit hold duration,-0.6,negative,Value,payment hold policy,-0.5,negative,Value,holding deposit issue,-0.8,negative,Value,extra charges
+62,There was no maintenance staff on site to open our window,negative,-0.5,Staff,Maintenance staff availability,-0.5,negative,Staff,maintenance service,-0.5,negative,Facilities,window maintenance,-0.8,negative,Staff,maintenance staff
+63,Not enough plugs and sockets,negative,-0.6,Facilities,Electrical sockets,-0.4,negative,Room,electrical outlets,-0.3,negative,Facilities,insufficient plugs,-0.8,negative,Room,room amenities
+64,Obvious smell of cigarette smoke in room despite asking for non smoking room,negative,-0.9,Room,Room smoke smell,-0.8,negative,Room,smoking policy violation,-0.6,negative,Room,cigarette smoke smell,-0.8,negative,Room,smoke smell
+65,single bed was really squeeky,negative,-0.6,Room,Bed squeakiness,-0.5,negative,Room,bed comfort,-0.5,negative,Room,bed noise,-0.8,negative,Room,bed quality
+66,Overpriced,negative,-0.7,Value,Price,-0.6,negative,Value,hotel pricing,-0.5,negative,Value,pricing,-0.8,negative,Value,price
+67,Sausages Scrambled eggs definitely not free range,negative,-0.7,Food,food quality,-0.5,negative,Food,breakfast quality,-0.3,negative,Food,breakfast quality,-0.5,negative,Food,breakfast quality
+68,No clear instructions about using the facilities an what I was entitled too,negative,-0.7,Facilities,Facility instructions,-0.5,negative,Facilities,facility usage instructions,-0.3,negative,Facilities,lack of instructions,-0.6,negative,Facilities,facility information
+69,this room was supposed to be an upgrade from our original booking,negative,-0.4,Room,Room upgrade experience,-0.4,negative,Room,room upgrade disappointment,0.0,neutral,Room,room upgrade expectation,0.0,neutral,Room,room upgrade
+70,Need to pay for the swimming pool,negative,-0.4,Overall,Swimming pool cost,-0.5,negative,Facilities,pool access fee,-0.3,negative,Facilities,swimming pool fees,-0.6,negative,Facilities,pool fee
+71,I tried to eat but felt distgusted and bought breakfast outside the hotel,negative,-0.7,,,-0.7,negative,Food,breakfast quality,-0.6,negative,Food,breakfast quality,-0.8,negative,Food,breakfast quality
+72,Oh plus 21 to park 7 Wifi 4 to use the so called filthy gym,negative,-0.7,,,-0.7,negative,Facilities,gym quality,-0.6,negative,Facilities,gym cleanliness,-0.8,negative,Facilities,gym cleanliness
+73,Bed was broken,negative,-0.7,Room,Bed condition,-0.7,negative,Room,bed condition,-0.8,negative,Room,bed condition,-0.8,negative,Room,bed quality
+74,What a shame,negative,-0.7,,,-0.5,negative,Overall,general disappointment,-0.5,negative,Overall,general disappointment,-0.5,negative,Overall,general experience
+75,The hotel is a bit old fasioned,negative,-0.6,Room,Hotel decor,-0.3,negative,Room,room decor,-0.1,neutral,Overall,hotel style,-0.1,neutral,Overall,hotel style
+76,Was originally offered a room with no window and no breakfast for 100,negative,-0.8,Room,room offering,-0.6,negative,Value,room and breakfast offer,-0.5,negative,Room,room without window,-0.8,negative,Room,room quality
+77,Paid Wifi was expensive and did not work,negative,-0.9,Overall,Wifi functionality cost,-0.6,negative,Facilities,wifi service,-0.6,negative,Facilities,wifi cost and functionality,-0.8,negative,Facilities,wifi service
+78,I did not like it,negative,-0.7,,,-0.5,negative,Overall,general experience,-0.5,negative,Overall,general dissatisfaction,-0.8,negative,Overall,general stay
+79,Pillows were uncomfortable,negative,-0.8,Room,bedding comfort,-0.5,negative,Room,pillow comfort,-0.5,negative,Room,pillow comfort,-0.8,negative,Room,pillow comfort
+80,Location,neutral,0.1,Location,Business location,0.0,neutral,Location,hotel location,0.0,neutral,Location,Location,0.0,neutral,Location,location
+81,Possibility to pay extra for breakfast if not included,neutral,0.0,Food,Breakfast payment option,0.0,neutral,Food,breakfast availability,0.0,neutral,Food,breakfast payment option,0.0,neutral,Food,breakfast option
+82,Go to breakfast early,neutral,0.0,,,0.1,neutral,Food,breakfast timing,0.0,neutral,Food,breakfast timing,0.0,neutral,Food,breakfast timing
+83,Double single bed to form a king size bed,neutral,0.0,Room,bed configuration,0.3,positive,Room,bed configuration,0.0,neutral,Room,bed configuration,0.0,neutral,Room,bed size
+84,Needs an upgrade but current condition is reflected in the room rate,neutral,0.1,Room,Room Condition,-0.1,neutral,Room,room condition,0.1,neutral,Room,room condition,0.0,neutral,Value,room rate
+85,I need my electronic invoince,neutral,-0.1,Value,electronic invoice,-0.3,negative,Value,billing process,0.0,neutral,Overall,request for invoice,0.0,neutral,Value,invoice request
+86,N a,neutral,0.0,,,0.0,neutral,Overall,incomplete text,0.0,neutral,Overall,ambiguous,0.0,neutral,Overall,no comment
+87,We got in late from our play and there was good food available but could have been better,neutral,0.2,Food,Food availability,0.1,neutral,Food,late night food availability,0.1,neutral,Food,food quality,0.0,neutral,Food,late food availability
+88,The Location of the property.,neutral,0.0,Location,Location,0.0,neutral,Location,property location,0.0,neutral,Location,property location,0.0,neutral,Location,property location
+89,They do have a spa but did not try this so I am unable to comment.,neutral,0.0,Location,Spa availability,0.0,neutral,Facilities,spa availability,0.0,neutral,Facilities,spa experience,0.0,neutral,Facilities,spa facilities
+90,The noisy room and unsympathetic manager,null_topic,-0.8,,,-0.7,negative,Room,room noise and staff attitude,-0.6,negative,Room,noisy room,-0.8,negative,Room,room noise
+91,It was all round good for us,null_topic,0.8,,,0.5,positive,Overall,general experience,0.5,positive,Overall,general experience,0.6,positive,Overall,general experience
+92,Sorry Tara you ve lost my business,null_topic,-1.0,,,-1.0,negative,Staff,customer service,-0.8,negative,Overall,loss of business,-0.8,negative,Staff,staff service
+93,Everything,null_topic,0.1,,,0.0,neutral,Overall,general experience,0.0,neutral,Overall,ambiguous,0.0,neutral,Overall,general experience
+94,Just awesome,null_topic,1.0,,,1.0,positive,Overall,general experience,0.9,positive,Overall,general experience,0.8,positive,Overall,general stay
+95,Perhaps they should update the rolling stock,null_topic,-0.4,,,-0.3,negative,Facilities,transportation equipment,-0.3,negative,Facilities,rolling stock condition,-0.5,negative,Facilities,train quality
+96,I didn t like it a all.,null_topic,-0.8,,,-1.0,negative,Overall,general experience,-1.0,negative,Overall,general dissatisfaction,-0.8,negative,Overall,general experience
+97,No downfalls though all was good,null_topic,0.8,,,0.5,positive,Overall,general experience,0.3,positive,Overall,general experience,0.8,positive,Overall,overall experience
+98,N A,null_topic,0.0,,,0.0,neutral,Overall,no information,0.0,neutral,Overall,N A,0.0,neutral,Overall,no comment
+99,Nothing to dislike,null_topic,0.9,,,0.5,positive,Overall,general experience,0.3,positive,Overall,general satisfaction,0.5,positive,Overall,general experience

@@ -1,0 +1,54 @@
+{
+  "threshold": 0.2,
+  "hotel": "Copthorne Tara Hotel London Kensington",
+  "date_range": [
+    "2015-08-04",
+    "2017-07-31"
+  ],
+  "donut": {
+    "reviews": 3564,
+    "reviews_with_sentences": 3558,
+    "sentences": 11031,
+    "positive": 5302,
+    "neutral": 1186,
+    "negative": 4543,
+    "positive_pct": 48.1,
+    "neutral_pct": 10.8,
+    "negative_pct": 41.2
+  },
+  "trajectory": {
+    "from": "2017-02-28",
+    "to": "2017-07-31",
+    "sentences": 2180,
+    "positive": 986,
+    "neutral": 242,
+    "negative": 952
+  },
+  "star_x_sentiment": {
+    "1": {
+      "negative": 0,
+      "neutral": 0,
+      "positive": 0
+    },
+    "2": {
+      "negative": 126,
+      "neutral": 19,
+      "positive": 21
+    },
+    "3": {
+      "negative": 996,
+      "neutral": 161,
+      "positive": 202
+    },
+    "4": {
+      "negative": 2177,
+      "neutral": 490,
+      "positive": 1655
+    },
+    "5": {
+      "negative": 1244,
+      "neutral": 516,
+      "positive": 3424
+    }
+  }
+}

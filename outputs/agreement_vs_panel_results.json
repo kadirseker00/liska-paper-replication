@@ -1,0 +1,136 @@
+{
+  "n_after_filtering": 81,
+  "n_raw": 100,
+  "pairwise_kappa": {
+    "gemini_vs_claude": {
+      "category": 0.667,
+      "sentiment": 0.957
+    },
+    "gemini_vs_gpt": {
+      "category": 0.6,
+      "sentiment": 0.878
+    },
+    "gemini_vs_llama": {
+      "category": 0.652,
+      "sentiment": 0.918
+    },
+    "claude_vs_gpt": {
+      "category": 0.779,
+      "sentiment": 0.836
+    },
+    "claude_vs_llama": {
+      "category": 0.895,
+      "sentiment": 0.875
+    },
+    "gpt_vs_llama": {
+      "category": 0.823,
+      "sentiment": 0.96
+    }
+  },
+  "panel_majority_coverage": {
+    "sentiment": 81,
+    "category": 81
+  },
+  "vs_panel_majority": {
+    "sentiment": {
+      "Gemini": {
+        "n": 81,
+        "kappa": 0.918,
+        "kappa_ci95": [
+          0.836,
+          0.98
+        ],
+        "accuracy": 0.951,
+        "macro_precision": 0.963,
+        "macro_recall": 0.889,
+        "macro_f1": 0.915,
+        "macro_f1_ci95": [
+          0.819,
+          0.983
+        ]
+      },
+      "VADER": {
+        "n": 81,
+        "kappa": 0.46,
+        "kappa_ci95": [
+          0.326,
+          0.588
+        ],
+        "accuracy": 0.63,
+        "macro_precision": 0.689,
+        "macro_recall": 0.648,
+        "macro_f1": 0.584,
+        "macro_f1_ci95": [
+          0.475,
+          0.68
+        ]
+      },
+      "RoBERTa": {
+        "n": 81,
+        "kappa": 0.728,
+        "kappa_ci95": [
+          0.604,
+          0.845
+        ],
+        "accuracy": 0.827,
+        "macro_precision": 0.784,
+        "macro_recall": 0.807,
+        "macro_f1": 0.78,
+        "macro_f1_ci95": [
+          0.678,
+          0.872
+        ]
+      }
+    },
+    "category": {
+      "Gemini": {
+        "n": 81,
+        "kappa": 0.682,
+        "kappa_ci95": [
+          0.564,
+          0.788
+        ],
+        "accuracy": 0.741,
+        "macro_precision": 0.661,
+        "macro_recall": 0.678,
+        "macro_f1": 0.667,
+        "macro_f1_ci95": [
+          0.555,
+          0.739
+        ]
+      },
+      "BART-MNLI": {
+        "n": 81,
+        "kappa": 0.426,
+        "kappa_ci95": [
+          0.302,
+          0.542
+        ],
+        "accuracy": 0.506,
+        "macro_precision": 0.563,
+        "macro_recall": 0.488,
+        "macro_f1": 0.468,
+        "macro_f1_ci95": [
+          0.365,
+          0.546
+        ]
+      }
+    }
+  },
+  "panel_label_distribution": {
+    "sentiment": {
+      "positive": 36,
+      "negative": 33,
+      "neutral": 12
+    },
+    "category": {
+      "Room": 24,
+      "Staff": 13,
+      "Food": 12,
+      "Location": 11,
+      "Facilities": 9,
+      "Overall": 8,
+      "Value": 4
+    }
+  }
+}
