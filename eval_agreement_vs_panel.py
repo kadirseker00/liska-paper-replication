@@ -20,7 +20,7 @@ from collections import Counter
 
 import numpy as np
 import pandas as pd
-from sklearn.metrics import (accuracy_score, cohen_kappa_score, f1_score,
+from sklearn.metrics import (accuracy_score, classification_report, cohen_kappa_score, f1_score,
                              precision_score, recall_score)
 
 SENT_POS_THRESH, SENT_NEG_THRESH = 0.2, -0.2
@@ -66,6 +66,11 @@ def scores(y_true, y_pred, labels):
         "macro_recall": round(recall_score(y_true, y_pred, labels=labels, average="macro", zero_division=0), 3),
         "macro_f1": round(macro(y_true, y_pred), 3),
         "macro_f1_ci95": bootstrap_ci(y_true, y_pred, macro),
+        "per_class": {
+            lab: {k: (int(v) if k == "support" else round(v, 3)) for k, v in rep.items()}
+            for lab, rep in classification_report(y_true, y_pred, labels=labels, output_dict=True,
+                                                  zero_division=0).items() if lab in labels
+        },
     }
 
 

@@ -47,7 +47,27 @@
         "macro_f1_ci95": [
           0.819,
           0.983
-        ]
+        ],
+        "per_class": {
+          "negative": {
+            "precision": 0.943,
+            "recall": 1.0,
+            "f1-score": 0.971,
+            "support": 33
+          },
+          "neutral": {
+            "precision": 1.0,
+            "recall": 0.667,
+            "f1-score": 0.8,
+            "support": 12
+          },
+          "positive": {
+            "precision": 0.947,
+            "recall": 1.0,
+            "f1-score": 0.973,
+            "support": 36
+          }
+        }
       },
       "VADER": {
         "n": 81,
@@ -63,7 +83,27 @@
         "macro_f1_ci95": [
           0.475,
           0.68
-        ]
+        ],
+        "per_class": {
+          "negative": {
+            "precision": 0.917,
+            "recall": 0.333,
+            "f1-score": 0.489,
+            "support": 33
+          },
+          "neutral": {
+            "precision": 0.265,
+            "recall": 0.75,
+            "f1-score": 0.391,
+            "support": 12
+          },
+          "positive": {
+            "precision": 0.886,
+            "recall": 0.861,
+            "f1-score": 0.873,
+            "support": 36
+          }
+        }
       },
       "RoBERTa": {
         "n": 81,
@@ -79,7 +119,27 @@
         "macro_f1_ci95": [
           0.678,
           0.872
-        ]
+        ],
+        "per_class": {
+          "negative": {
+            "precision": 0.96,
+            "recall": 0.727,
+            "f1-score": 0.828,
+            "support": 33
+          },
+          "neutral": {
+            "precision": 0.474,
+            "recall": 0.75,
+            "f1-score": 0.581,
+            "support": 12
+          },
+          "positive": {
+            "precision": 0.919,
+            "recall": 0.944,
+            "f1-score": 0.932,
+            "support": 36
+          }
+        }
       }
     },
     "category": {
@@ -97,7 +157,51 @@
         "macro_f1_ci95": [
           0.555,
           0.739
-        ]
+        ],
+        "per_class": {
+          "Room": {
+            "precision": 0.778,
+            "recall": 0.875,
+            "f1-score": 0.824,
+            "support": 24
+          },
+          "Staff": {
+            "precision": 0.909,
+            "recall": 0.769,
+            "f1-score": 0.833,
+            "support": 13
+          },
+          "Food": {
+            "precision": 0.923,
+            "recall": 1.0,
+            "f1-score": 0.96,
+            "support": 12
+          },
+          "Location": {
+            "precision": 0.769,
+            "recall": 0.909,
+            "f1-score": 0.833,
+            "support": 11
+          },
+          "Facilities": {
+            "precision": 0.5,
+            "recall": 0.444,
+            "f1-score": 0.471,
+            "support": 9
+          },
+          "Value": {
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1-score": 0.75,
+            "support": 4
+          },
+          "Overall": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 8
+          }
+        }
       },
       "BART-MNLI": {
         "n": 81,
@@ -113,7 +217,51 @@
         "macro_f1_ci95": [
           0.365,
           0.546
-        ]
+        ],
+        "per_class": {
+          "Room": {
+            "precision": 0.889,
+            "recall": 0.333,
+            "f1-score": 0.485,
+            "support": 24
+          },
+          "Staff": {
+            "precision": 0.889,
+            "recall": 0.615,
+            "f1-score": 0.727,
+            "support": 13
+          },
+          "Food": {
+            "precision": 0.875,
+            "recall": 0.583,
+            "f1-score": 0.7,
+            "support": 12
+          },
+          "Location": {
+            "precision": 0.714,
+            "recall": 0.909,
+            "f1-score": 0.8,
+            "support": 11
+          },
+          "Facilities": {
+            "precision": 0.4,
+            "recall": 0.222,
+            "f1-score": 0.286,
+            "support": 9
+          },
+          "Value": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 4
+          },
+          "Overall": {
+            "precision": 0.171,
+            "recall": 0.75,
+            "f1-score": 0.279,
+            "support": 8
+          }
+        }
       }
     }
   },
