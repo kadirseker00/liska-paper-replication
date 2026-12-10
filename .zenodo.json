@@ -1,0 +1,27 @@
+{
+  "title": "Liska: Replication Package for an LLM-Driven Multilingual Reputation Management and Feedback Analysis Platform",
+  "description": "<p>Replication package for Abdulkadir Şeker’s manuscript <em>Liska: An LLM-Driven Multilingual Reputation Management and Feedback Analysis Platform</em>, under review at <em>Current Issues in Tourism</em>. The package contains derived data, prompts, notebooks, evaluation scripts, and supporting results and figures.</p><p>The evaluation code is available under the MIT License. Derived data from the 515K Hotel Reviews Data in Europe dataset follow the source dataset’s CC0 1.0 Public Domain Dedication, as documented in the repository README.</p>",
+  "creators": [
+    {
+      "name": "Şeker, Abdulkadir"
+    }
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "online reputation management",
+    "hotel reviews",
+    "large language models",
+    "sentiment analysis",
+    "replication package"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.kaggle.com/datasets/jiashenliu/515k-hotel-reviews-data-in-europe",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    }
+  ]
+}
