@@ -26,29 +26,134 @@
   },
   "star_x_sentiment": {
     "1": {
-      "negative": 0,
-      "neutral": 0,
-      "positive": 0
+      "negative": 23,
+      "neutral": 3,
+      "positive": 5
     },
     "2": {
-      "negative": 126,
-      "neutral": 19,
-      "positive": 21
+      "negative": 397,
+      "neutral": 63,
+      "positive": 47
     },
     "3": {
-      "negative": 996,
-      "neutral": 161,
-      "positive": 202
+      "negative": 1341,
+      "neutral": 229,
+      "positive": 453
     },
     "4": {
-      "negative": 2177,
-      "neutral": 490,
-      "positive": 1655
+      "negative": 2123,
+      "neutral": 566,
+      "positive": 2382
     },
     "5": {
-      "negative": 1244,
-      "neutral": 516,
-      "positive": 3424
+      "negative": 659,
+      "neutral": 325,
+      "positive": 2415
     }
+  },
+  "kpi_strip": {
+    "months": [
+      "2017-02",
+      "2017-03",
+      "2017-04",
+      "2017-05",
+      "2017-06",
+      "2017-07"
+    ],
+    "tiles": [
+      {
+        "name": "Total Reviews",
+        "value": "3,564",
+        "change": 1.65,
+        "change_unit": "%",
+        "trend": [
+          0,
+          -1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "name": "Hotel Score (/5)",
+        "value": "3.89",
+        "change": -6.78,
+        "change_unit": "%",
+        "trend": [
+          0,
+          -1,
+          -1,
+          1,
+          -1
+        ]
+      },
+      {
+        "name": "Mean Sentence Sentiment",
+        "value": "-0.01",
+        "change": -0.12,
+        "change_unit": "points",
+        "trend": [
+          0,
+          -1,
+          -1,
+          1,
+          -1
+        ]
+      },
+      {
+        "name": "Negative Sentences",
+        "value": "49.0%",
+        "change": 10.55,
+        "change_unit": "pp",
+        "trend": [
+          0,
+          -1,
+          -1,
+          1,
+          -1
+        ]
+      }
+    ]
+  },
+  "conflict_review_level": {
+    "reviews": 8352,
+    "matrix": {
+      "1": {
+        "negative": 123,
+        "neutral": 7,
+        "positive": 2,
+        "mixed": 64
+      },
+      "2": {
+        "negative": 299,
+        "neutral": 22,
+        "positive": 5,
+        "mixed": 505
+      },
+      "3": {
+        "negative": 375,
+        "neutral": 52,
+        "positive": 16,
+        "mixed": 1479
+      },
+      "4": {
+        "negative": 282,
+        "neutral": 124,
+        "positive": 487,
+        "mixed": 2430
+      },
+      "5": {
+        "negative": 73,
+        "neutral": 85,
+        "positive": 930,
+        "mixed": 992
+      }
+    },
+    "mixed_pct": 65.5,
+    "five_star_all_negative": 73,
+    "five_star_all_negative_only_disliked_field": 56,
+    "five_star_all_negative_median_sentences": 1.0,
+    "one_star_all_positive": 2,
+    "five_star_reviews": 2080
   }
 }
