@@ -1,5 +1,7 @@
 # Liska: replication package
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25070308.svg)](https://doi.org/10.5281/zenodo.25070308)
+
 This repository contains the data, prompts, and evaluation code for the article
 
 > Şeker, A. *Liska: An LLM-Driven Multilingual Reputation Management and Feedback Analysis Platform.* Manuscript under review at *Current Issues in Tourism*.
