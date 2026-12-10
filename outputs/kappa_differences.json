@@ -1,0 +1,70 @@
+{
+  "n_sentiment": 81,
+  "n_category": 81,
+  "n_boot": 2000,
+  "seed": 42,
+  "sentiment": {
+    "Gemini - RoBERTa": {
+      "kappa": {
+        "difference": 0.189,
+        "ci95": [
+          0.058,
+          0.325
+        ],
+        "share_of_resamples_with_difference_le_0": 0.0015,
+        "n_resamples": 2000
+      },
+      "macro_f1": {
+        "difference": 0.135,
+        "ci95": [
+          0.023,
+          0.248
+        ],
+        "share_of_resamples_with_difference_le_0": 0.013,
+        "n_resamples": 2000
+      }
+    },
+    "Gemini - VADER": {
+      "kappa": {
+        "difference": 0.458,
+        "ci95": [
+          0.317,
+          0.602
+        ],
+        "share_of_resamples_with_difference_le_0": 0.0,
+        "n_resamples": 2000
+      },
+      "macro_f1": {
+        "difference": 0.33,
+        "ci95": [
+          0.212,
+          0.458
+        ],
+        "share_of_resamples_with_difference_le_0": 0.0,
+        "n_resamples": 2000
+      }
+    }
+  },
+  "category": {
+    "Gemini - BART-MNLI": {
+      "kappa": {
+        "difference": 0.255,
+        "ci95": [
+          0.104,
+          0.404
+        ],
+        "share_of_resamples_with_difference_le_0": 0.0,
+        "n_resamples": 2000
+      },
+      "macro_f1": {
+        "difference": 0.199,
+        "ci95": [
+          0.068,
+          0.31
+        ],
+        "share_of_resamples_with_difference_le_0": 0.0025,
+        "n_resamples": 2000
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "title": "Liska: Replication Package for an LLM-Driven Multilingual Reputation Management and Feedback Analysis Platform",
-  "description": "<p>Replication package for Abdulkadir Şeker’s manuscript <em>Liska: An LLM-Driven Multilingual Reputation Management and Feedback Analysis Platform</em>, under review at <em>Current Issues in Tourism</em>. The package contains derived data, prompts, notebooks, evaluation scripts, and supporting results and figures.</p><p>The evaluation code is available under the MIT License. Derived data from the 515K Hotel Reviews Data in Europe dataset follow the source dataset’s CC0 1.0 Public Domain Dedication, as documented in the repository README.</p>",
+  "description": "<p>Replication package for Abdulkadir Şeker’s manuscript <em>Liska: An LLM-Driven Multilingual Reputation Management and Feedback Analysis Platform</em>, under review at <em>Current Issues in Tourism</em>. The package contains derived data, prompts, notebooks, evaluation scripts, and supporting results and figures.</p><p>The MIT License applies to the evaluation code. Derived data from the 515K Hotel Reviews Data in Europe dataset follow the source dataset’s CC0 1.0 Public Domain Dedication. Files in outputs/hrast_validation/ and outputs/haiku/hrast/ contain material from Costas Tziouvas’s Hotel Reviews: Aspects, Sentiments and Topics dataset (HRAST, Kaggle) and are shared under CC BY-NC 4.0. See the repository README for attribution and licence details.</p>",
   "creators": [
     {
       "name": "Şeker, Abdulkadir",
@@ -20,6 +20,12 @@
   "related_identifiers": [
     {
       "identifier": "https://www.kaggle.com/datasets/jiashenliu/515k-hotel-reviews-data-in-europe",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/costastziouvas/hotel-reviews-aspects-sentiments-and-topics",
       "relation": "isDerivedFrom",
       "resource_type": "dataset",
       "scheme": "url"
